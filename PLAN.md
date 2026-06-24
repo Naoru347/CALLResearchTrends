@@ -13,21 +13,30 @@ code-based scientometric analysis (the Li et al. 2025 CiteSpace study, rebuilt i
 - Point Claude at the **next unchecked task** and its acceptance criterion; that's the session's brief.
 - `Next action` below always names the immediate step.
 
-**Next action:** Phase 0 — create `requirements.txt` + venv (0.1), then clean the gold review set (0.3).
+**Next action:** Phase 0 — `requirements.txt` + venv (0.1) and the unified schema incl. author/affiliation fields (0.4); then start Phase 1 retrieval (1.1 OpenAlex, 1.2 Crossref) to enable the **2012–2023 coverage-validation test** Kasumi asked for. *(0.3 gold-set cleaning is done — see Done so far.)*
 
 ---
 
 ## Key facts (so we don't re-derive them)
-- Gold standard = **64** manually coded SR/MA studies in `SR_MA_Combined` (NOT 84 — the extra ~20 rows are a glossary + per-year count table; clean before use).
-- Full population so far = `2026-04-15 AllData.xlsx`, **1,301 articles, 2012–2024 (2024 partial)**, 4 journals (System already dropped).
+- Gold standard = **64** manually coded SR/MA studies in `SR_MA_Combined` (NOT 84 — the extra rows are a glossary + per-year count table + topics list; the sheet's own tally cell reads "Total: 64"). **Now cleaned + de-duplicated** → `data/gold_reviews.csv` (pipeline) and `data/SR_MA_Gold_2012-2023.xlsx` (shared with Kasumi). Breakdown: by journal CALL 29 / CALICO 12 / ReCALL 12 / LL&T 11; by origin 40 ERIC (`EJ`) + 24 manual adds (`KJ`); span 2012–2023.
+- The coded sheet has **0 duplicate IDs**; the duplicates Kasumi saw live in the separate `Duplicate MA_SR IDs` scratch tab (candidate pool, not the gold set) — reconciliation documented in the shared xlsx.
+- **Keyword-recall finding** (her terms: review/systematic/scoping/synthesis/meta-analysis/meta analysis/scientometric): recovers **47/64 on titles only, 63/64 on title+abstract+subject**; one review (`EJ1250381` "CALL Research: Where Are We Now?") has no review-type term anywhere → justifies searching full-text fields + an LLM screen, not title keywords. Seed list should also add: bibliometric, meta-synthesis, state-of-the-art, research review, research trends, literature review, umbrella/mapping review.
+- **Coverage framing (two numbers, not one):** *article-level* recovery via ERIC+OpenAlex+Crossref merged on DOI is realistically near-100% (well-indexed journals); *reference-list completeness* (needed for co-citation) is the binding constraint, varies by source, and gets **reported as a metric** rather than assumed.
+- **OpenAlex coverage probe (2026-06-24, `sources/openalex.py`):** article + DOI recovery 100% across all four journals; but *reference* completeness varies sharply — CALL ~100% (median 62 refs) incl. 2013, ReCALL ~95%, CALICO 2018 only 18%, **LL&T 2023 0%** (and only 34% with affiliations). → LL&T (and older CALICO) is the coverage risk; **Crossref triangulation (1.2/1.6) is required, not optional**, and the LL&T affiliation gap will also hit Phase 3B.
+- **Window = census, not an arbitrary 14 years:** 2012 = first SR/MA appearance in the four journals; 2025 = most recent complete year. Frame as "full coverage from inception to present" in methods.
+- **CALL full-text access lost (Kasumi):** non-blocking — the pipeline runs on metadata + references (OpenAlex/Crossref), not full text; full text only matters for manual coding verification (cover via ILL / Josh's access).
+- Full population so far = `2026-04-15 AllData.xlsx`, **1,301 articles, 2012–2024 (2024 partial)**, 4 journals (System already dropped). **2024 (complete) + 2025 still to be retrieved.**
 - Coding schema (12 fields): CALL Subfield, Environment, Target Language, Sample Size, Primary Data, Collection Period, Collection Period (Years), Collection Pool, Research Types, Methodology, Key Findings, Research Foci.
 - Scientometric benchmark — Li et al. (2025) DGBLL: 205 articles → 464 nodes, 1,568 links, modularity 0.804, 7 clusters (≥20 members).
 - LLM coding runs **locally, free** on Josh's RTX 4070 (12 GB): Qwen2.5-14B-Instruct via Ollama, structured JSON outputs, temp 0 + pinned digest for reproducibility.
 
-## Open decisions (pending Kasumi)
-- [ ] Final **de-duplicated 64-review list** + her **coding definitions** (the glossary rows are a start).
-- [ ] Confirm **4 journals, 2012–2025** scope.
+## Open decisions
+- [x] ~~Confirm **4 journals, 2012–2025** scope~~ — **confirmed by Kasumi** (CALL, ReCALL, CALICO, LL&T, through 2025).
+- [x] ~~Final **de-duplicated 64-review list**~~ — **done & sent** (`SR_MA_Gold_2012-2023.xlsx`).
+- [ ] **Coding definitions** from Kasumi for the 12 fields (glossary rows are a start). *Offered: draft a starter rubric from data + glossary for her to correct if she's slow.*
 - [ ] Co-citation corpus: **reviews-only vs full population** (recommendation: do both — population for the map, reviews as the focal layer).
+- [ ] **Coverage emphasis:** treat retrieval completeness as the credibility foundation (Josh's lean) vs elevate it to a central focus of the paper — **pending Kasumi**.
+- [ ] **Gender analysis:** confirm it stays an *exploratory* layer (name-based inference, documented error rates, manual check of focal authors) given weak accuracy on romanized East Asian names.
 
 ## Done so far
 - [x] Repo + dataset review; mapped emails → required functionality.
@@ -35,18 +44,21 @@ code-based scientometric analysis (the Li et al. 2025 CiteSpace study, rebuilt i
 - [x] Phase 3 feasibility spike — `scientometric_feasibility.py` — **co-citation is feasible**; bottleneck is ID resolution + reference completeness, not corpus size.
 - [x] Preliminary co-citation map — `make_citation_network.py` → `data/cocitation_network_preliminary.png`.
 - [x] Found gold-set count error (n=64) + glossary contamination.
+- [x] **Scope confirmed with Kasumi** (4 journals, 2012–2025).
+- [x] **Cleaned + de-duplicated the 64 gold reviews** → `data/gold_reviews.csv` + `data/SR_MA_Gold_2012-2023.xlsx` (with reconciliation sheet; sent to Kasumi).
+- [x] **Keyword-recall check** of Kasumi's terms vs the 64 (47/64 title-only, 63/64 title+abstract+subject).
 
 ---
 
 ## Phase 0 — Foundations & data hygiene
-- [ ] **0.1** `requirements.txt` + venv with pinned versions (requests, openpyxl, pandas, networkx, python-louvain, matplotlib, scikit-learn, spacy, sentence-transformers/bertopic, rapidfuzz, instructor/outlines). *Done when a fresh `pip install -r requirements.txt` reproduces the env.*
+- [ ] **0.1** `requirements.txt` + venv with pinned versions (requests, openpyxl, pandas, networkx, python-louvain, matplotlib, scikit-learn, spacy, sentence-transformers/bertopic, rapidfuzz, instructor/outlines). *Done when a fresh `pip install -r requirements.txt` reproduces the env.* — **`requirements.txt` written; venv still to create.**
 - [ ] **0.2** Bring canonical inputs into the repo under `data/raw/` (the two xlsx + Li PDF) or document their paths. *Done when scripts read from repo-relative paths.*
-- [ ] **0.3** Clean `SR_MA_Combined` → `data/gold_reviews.csv`: drop the 20 glossary/count rows, resolve `Duplicate MA_SR IDs`, keep the 12 coded fields + id/title/source/year. *Done when the file has exactly the unique real reviews (~64) and no glossary rows.*
-- [ ] **0.4** Define the **unified record schema** (id, doi, title, authors[], year, source, abstract, subject, references[], cited_by_count) in a small `schema.py` / docstring. *Done when documented and used by Phase 1 adapters.*
+- [x] **0.3** Clean `SR_MA_Combined` → `data/gold_reviews.csv` (+ shareable `data/SR_MA_Gold_2012-2023.xlsx`): dropped glossary/count/topics rows, verified 64 unique IDs (0 dups), kept 12 coded fields + id/title/author/source/year, documented reconciliation vs the scratch tab. **Done.**
+- [x] **0.4** Define the **unified record schema** in a small `schema.py` / docstring. Core: id, doi, title, year, source, abstract, subject, references[], cited_by_count. **Now also structured `authorships[]`** = {display_name, position, institution(s) {name, ROR}, country_code} — required for the affiliation/country/R-status/gender analyses (Phase 3B). **Done — `schema.py` (stdlib dataclasses), consumed by `sources/openalex.py`.**
 - [ ] **0.5** Update `Searches.py` ISSN list to the 4 journals (drop System's two ISSNs). *Done when only 4 ISSNs remain.*
 
 ## Phase 1 — Multi-source retrieval & coverage  *(critical path — feasibility showed everything downstream depends on this)*
-- [ ] **1.1** `sources/openalex.py`: query works by ISSN + year → unified records incl. `referenced_works` + `cited_by_count`. *Done when it returns clean records for one journal-year.*
+- [x] **1.1** `sources/openalex.py`: query works by ISSN + year → unified records incl. `referenced_works` + `cited_by_count` + authorships (institution/ROR/country). Cursor-paginated, polite pool. **Done — validated on 5 journal-years; coverage probe banked above.**
 - [ ] **1.2** `sources/crossref.py`: query by ISSN + year → unified records incl. `references` where deposited. *Done when one journal-year returns records.*
 - [ ] **1.3** Refactor `ericAPIinterface.py` → `sources/eric.py` emitting the unified schema. *Done when ERIC output matches the schema.*
 - [ ] **1.4** `retrieval/merge.py`: normalize DOIs, dedupe across sources on DOI, fuzzy title+year fallback for DOI-less records. *Done when merging the 3 sources for one year yields no obvious duplicates.*
@@ -54,6 +66,7 @@ code-based scientometric analysis (the Li et al. 2025 CiteSpace study, rebuilt i
 - [ ] **1.6** `retrieval/references.py`: fill reference lists per article from OpenAlex + Crossref (+ OpenCitations if needed); report coverage. *Done when reference coverage for the 64 reviews is materially > the spike's 16/64.*
 - [ ] **1.7** Extend retrieval to **2024 (complete) + 2025** across all sources. *Done when the merged dataset spans 2012–2025.*
 - [ ] **1.8** `retrieval/validate_toc.py`: compare merged set to journal tables of contents → coverage %. *Done when we can state the coverage number (the "~100%?" answer) → addresses RQ1 counts.*
+- [ ] **1.9** **Coverage-validation test (Kasumi deliverable):** run multi-source retrieval over **2012–2023** and compare against (a) the known ~1,301-article population and (b) the 64 gold reviews; report article-level recovery % and **list any manual `KJ` additions not independently recovered** (validates her manual additions). *Done when we can hand Kasumi a recovery-rate table for 2012–2023.*
 
 ## Phase 2 — Citation enrichment (full population)
 - [ ] **2.1** Pull references + citation counts for the **entire** retrieved population (not just reviews), cached locally. *Done when the population has reference/citation fields for the population-level co-citation map.*
@@ -68,35 +81,44 @@ code-based scientometric analysis (the Li et al. 2025 CiteSpace study, rebuilt i
 - [ ] **3.7** `scientometrics/burst.py`: Kleinberg burst detection — **Table 2 equivalent**; apply to the 2022 spike. *Done when we get a burst table with begin/end/strength.*
 - [ ] **3.8** *(stretch)* keyword co-occurrence + author co-citation networks.
 
+## Phase 3B — Author, affiliation & collaboration analysis  *(NEW — per Kasumi's RQs; scope addition)*
+- [ ] **3B.1** Author/affiliation enrichment: attach `institution(s)`, ROR, and `country_code` to every authorship from the Phase 1 OpenAlex data. *Done when reviews (and population) carry per-author affiliation + country.*
+- [ ] **3B.2** **R-status:** crosswalk US institutions → Carnegie classification (R1/R2/etc.) via ROR/name join to the Carnegie/IPEDS list. *Done when US-affiliated authors get a Carnegie tier; non-US flagged as out-of-scope (Carnegie is US-only).*
+- [ ] **3B.3** **Author gender (exploratory):** name-based inference (genderize.io / Namsor) with **reported error rates** + manual verification of focal authors; document the romanized-East-Asian-name limitation. *Done when we have a gendered author table + an accuracy/coverage note.*
+- [ ] **3B.4** **Collaboration network:** co-authorship graph (nodes = authors / institutions / countries) → centrality + components. *Done when a co-authorship network renders.*
+- [ ] **3B.5** **Citation-pattern analysis by attribute:** citations vs country / affiliation / R-status / gender (cross-tabs + simple models). *Done when we can answer Kasumi's hypotheses with caveats.*
+
 ## Phase 4 — Automated coding & validation (local LLM)
 - [ ] **4.1** Stand up Ollama + Qwen2.5-14B-Instruct, OpenAI-compatible endpoint; pin model digest. *Done when a test prompt returns valid JSON locally.*
-- [ ] **4.2** Pydantic schema mirroring the 12 coding fields + rubric prompt (use Kasumi's definitions). *Done when schema validates against a few gold rows.*
+- [ ] **4.2** Pydantic schema mirroring the 12 coding fields + rubric prompt (use Kasumi's definitions; if slow, draft a starter rubric from the data + her glossary rows for her to correct). *Done when schema validates against a few gold rows.*
 - [ ] **4.3** Few-shot exemplars drawn from the 64 gold rows. *Done when exemplars are curated and versioned.*
 - [ ] **4.4** `coding/classify.py`: categorical classification (Subfield, Research Type, Methodology, Environment) → structured JSON. *Done when it codes all 64 reviews.*
 - [ ] **4.5** `coding/extract.py`: NER/regex for Target Language, Collection Period/Span, Sample Size, Collection Pool. *Done when it extracts these for the 64.*
 - [ ] **4.6** `coding/reliability.py`: Cohen's κ (automated vs manual), per field. *Done when we have a κ table — validates Kasumi's analysis.*
-- [ ] **4.7** Binary SR/MA **screen over the full population** → candidate reviews; validate recall against the 64. *Done when the screen recovers the known 64 + surfaces new candidates.*
+- [ ] **4.7** Binary SR/MA **screen over the full population** → candidate reviews; validate recall against the 64. **Search full-text fields + LLM judgment, not title keywords** (title-only keywords recover just 47/64; one review has no review-type term at all). *Done when the screen recovers the known 64 + surfaces new candidates.*
 - [ ] **4.8** Key Findings: summarization draft + human-in-the-loop checklist (not auto-validated). *Done when drafts exist for review.*
 
 ## Phase 5 — Synthesis & write-up support
-- [ ] **5.1** Map outputs to Kasumi's 5 RQs (counts; clusters/gaps; 2022-type spikes; methods used; how reviews inform one another).
+- [ ] **5.1** Map outputs to Kasumi's RQs (counts; clusters/gaps; 2022-type spikes; methods used; how reviews inform one another) **+ new author/equity RQs from Phase 3B (country, R-status, gender citation patterns).** *Confirm the final RQ list with Kasumi.*
 - [ ] **5.2** Final figures + tables (co-citation map, timeline, burst table, κ table, counts).
-- [ ] **5.3** Draft methods + limitations text (algorithm citations: Blondel 2008 Louvain, Kleinberg 2003 burst, LLR labeling).
+- [ ] **5.3** Draft methods + limitations text (algorithm citations: Blondel 2008 Louvain, Kleinberg 2003 burst, LLR labeling). **Limitations to cover:** reference-completeness coverage %, Carnegie R-status = US-only, name-based gender error rates (esp. East Asian names), and the census-window justification (2012 inception → 2025).
 
 ---
 
 ## Milestones (2–7 hrs/week pacing)
-- **M1 — late summer / early fall 2026:** Phases 0–1 → expanded, validated dataset through 2025 + review counts (RQ1).
+- **M1 — late summer / early fall 2026:** Phases 0–1 → expanded, validated dataset through 2025 + review counts (RQ1) + **the 2012–2023 coverage-validation deliverable for Kasumi (1.9).**
 - **M2 — Oct 2026:** Phase 2 + Phase 3 feasibility re-run.
 - **M3 — Nov–Dec 2026:** Phase 3 full (clusters, timeline, bursts).
-- **M4 — Dec 2026 – Jan 2027:** Phase 4 (coding + reliability; can overlap M3).
+- **M4 — Dec 2026 – Jan 2027:** Phase 4 (coding + reliability; can overlap M3) **+ Phase 3B (author/affiliation/gender/collaboration).**
 - **M5 — early 2027:** Phase 5 (synthesis, figures, methods text) → manuscript-ready.
+- ⚠️ **Bandwidth flag:** Phase 3B is a *new* analysis stream (Kasumi's affiliation/R-status/gender asks). At 2–7 hrs/wk it likely pushes M4–M5 ~3–4 weeks later, or we descope gender to a quick exploratory pass. Decide with Kasumi.
 
 ## Proposed module layout (target)
 ```
 sources/      eric.py  openalex.py  crossref.py
-retrieval/    merge.py  references.py  validate_toc.py
+retrieval/    merge.py  references.py  validate_toc.py  coverage_report.py
 scientometrics/ cocitation.py  clustering.py  labeling.py  timeline.py  burst.py
+bibliometrics/  affiliations.py  carnegie.py  gender.py  collaboration.py
 coding/       classify.py  extract.py  reliability.py
 data/         raw/  gold_reviews.csv  (caches, figures)
 ```
