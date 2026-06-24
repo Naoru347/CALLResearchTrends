@@ -13,7 +13,11 @@ code-based scientometric analysis (the Li et al. 2025 CiteSpace study, rebuilt i
 - Point Claude at the **next unchecked task** and its acceptance criterion; that's the session's brief.
 - `Next action` below always names the immediate step.
 
-**Next action:** Phase 0 — `requirements.txt` + venv (0.1) and the unified schema incl. author/affiliation fields (0.4); then start Phase 1 retrieval (1.1 OpenAlex, 1.2 Crossref) to enable the **2012–2023 coverage-validation test** Kasumi asked for. *(0.3 gold-set cleaning is done — see Done so far.)*
+**▶ Resume here (last worked 2026-06-24):** Phase 1 retrieval is underway — `schema.py` (0.4), `sources/openalex.py` (1.1), and `sources/crossref.py` (1.2) are **done and validated** against the live APIs. (0.1 partial: `requirements.txt` written, venv not yet created. 0.3 gold set done & sent.)
+
+**Next task → 1.4 `retrieval/merge.py`:** normalize DOIs and dedupe OpenAlex + Crossref on DOI (fuzzy title+year fallback for DOI-less records). *Acceptance: merging the two sources for one journal-year yields no obvious duplicates.* Then **1.5** (DOI-match the 64 gold reviews to the merged set) → **1.9** (the 2012–2023 coverage-validation report Kasumi is waiting on). ERIC refactor (1.3) can follow as a third source.
+
+**Carry-forward gotchas (don't rediscover these):** (a) CALICO must use **e-ISSN `2056-9017`** in Crossref — the print ISSN returns 0; (b) **LL&T deposits no reference metadata in any source** → plan to PDF-backfill the ~23 LL&T/CALICO review reference lists for the co-citation layer; (c) **affiliations come from OpenAlex**, not Crossref. Smoke-test either adapter standalone: `python3 sources/openalex.py` / `python3 sources/crossref.py`.
 
 ---
 
@@ -23,6 +27,11 @@ code-based scientometric analysis (the Li et al. 2025 CiteSpace study, rebuilt i
 - **Keyword-recall finding** (her terms: review/systematic/scoping/synthesis/meta-analysis/meta analysis/scientometric): recovers **47/64 on titles only, 63/64 on title+abstract+subject**; one review (`EJ1250381` "CALL Research: Where Are We Now?") has no review-type term anywhere → justifies searching full-text fields + an LLM screen, not title keywords. Seed list should also add: bibliometric, meta-synthesis, state-of-the-art, research review, research trends, literature review, umbrella/mapping review.
 - **Coverage framing (two numbers, not one):** *article-level* recovery via ERIC+OpenAlex+Crossref merged on DOI is realistically near-100% (well-indexed journals); *reference-list completeness* (needed for co-citation) is the binding constraint, varies by source, and gets **reported as a metric** rather than assumed.
 - **OpenAlex coverage probe (2026-06-24, `sources/openalex.py`):** article + DOI recovery 100% across all four journals; but *reference* completeness varies sharply — CALL ~100% (median 62 refs) incl. 2013, ReCALL ~95%, CALICO 2018 only 18%, **LL&T 2023 0%** (and only 34% with affiliations). → LL&T (and older CALICO) is the coverage risk; **Crossref triangulation (1.2/1.6) is required, not optional**, and the LL&T affiliation gap will also hit Phase 3B.
+- **Crossref triangulation diagnostic (2026-06-24, `sources/crossref.py`):**
+  - *References:* CALL 100% / ReCALL 85% in Crossref too; **CALICO ~0 ref-DOIs and LL&T deposits NO references (Crossref `references-count`=0 for all, 0 in OpenAlex)** → LL&T is a **true reference gap**, not a source artifact — no API recovers it.
+  - *Affiliations:* OpenAlex is the better source (Crossref ≈0% for ReCALL/LL&T) → **Phase 3B affiliation work leans on OpenAlex.**
+  - *ISSN gotcha:* CALICO must be queried in Crossref via **e-ISSN `2056-9017`** (print `0742-7778` → 0 hits). OpenAlex matches either.
+  - **Implication:** ~23/64 reviews (11 LL&T + 12 CALICO) sit in weak-/no-reference journals → for the co-citation layer, **backfill those reviews' reference lists from PDFs** (small N), don't expect APIs to provide them.
 - **Window = census, not an arbitrary 14 years:** 2012 = first SR/MA appearance in the four journals; 2025 = most recent complete year. Frame as "full coverage from inception to present" in methods.
 - **CALL full-text access lost (Kasumi):** non-blocking — the pipeline runs on metadata + references (OpenAlex/Crossref), not full text; full text only matters for manual coding verification (cover via ILL / Josh's access).
 - Full population so far = `2026-04-15 AllData.xlsx`, **1,301 articles, 2012–2024 (2024 partial)**, 4 journals (System already dropped). **2024 (complete) + 2025 still to be retrieved.**
@@ -50,6 +59,12 @@ code-based scientometric analysis (the Li et al. 2025 CiteSpace study, rebuilt i
 
 ---
 
+## Session log
+- **2026-06-24 (session 2):** Confirmed scope + n=64 with Kasumi; shipped the cleaned/de-duplicated gold set (`data/SR_MA_Gold_2012-2023.xlsx`); built `schema.py` (0.4), `sources/openalex.py` (1.1), `sources/crossref.py` (1.2); ran live coverage probes → **LL&T reference gap** + **CALICO e-ISSN** findings (see Key facts). Committed on branch `phase1/openalex-adapter`. **Stopped at: 1.4 (`retrieval/merge.py`).**
+- **2026-06-12 (session 1):** Repo/data review; scope mapping; LLM hosting decision (local Qwen2.5-14B); Phase 3 feasibility spike + preliminary co-citation map; found the n=64 gold-set count error.
+
+---
+
 ## Phase 0 — Foundations & data hygiene
 - [ ] **0.1** `requirements.txt` + venv with pinned versions (requests, openpyxl, pandas, networkx, python-louvain, matplotlib, scikit-learn, spacy, sentence-transformers/bertopic, rapidfuzz, instructor/outlines). *Done when a fresh `pip install -r requirements.txt` reproduces the env.* — **`requirements.txt` written; venv still to create.**
 - [ ] **0.2** Bring canonical inputs into the repo under `data/raw/` (the two xlsx + Li PDF) or document their paths. *Done when scripts read from repo-relative paths.*
@@ -59,11 +74,11 @@ code-based scientometric analysis (the Li et al. 2025 CiteSpace study, rebuilt i
 
 ## Phase 1 — Multi-source retrieval & coverage  *(critical path — feasibility showed everything downstream depends on this)*
 - [x] **1.1** `sources/openalex.py`: query works by ISSN + year → unified records incl. `referenced_works` + `cited_by_count` + authorships (institution/ROR/country). Cursor-paginated, polite pool. **Done — validated on 5 journal-years; coverage probe banked above.**
-- [ ] **1.2** `sources/crossref.py`: query by ISSN + year → unified records incl. `references` where deposited. *Done when one journal-year returns records.*
+- [x] **1.2** `sources/crossref.py`: query by ISSN + year → unified records incl. `references` (DOI-bearing) + affiliations/ROR where deposited. Cursor-paginated, polite pool. **Done — validated; triangulation diagnostic banked above; CALICO uses e-ISSN 2056-9017.**
 - [ ] **1.3** Refactor `ericAPIinterface.py` → `sources/eric.py` emitting the unified schema. *Done when ERIC output matches the schema.*
 - [ ] **1.4** `retrieval/merge.py`: normalize DOIs, dedupe across sources on DOI, fuzzy title+year fallback for DOI-less records. *Done when merging the 3 sources for one year yields no obvious duplicates.*
 - [ ] **1.5** **DOI-based matcher** for the 64 gold reviews (replaces the spike's crude title match). *Done when ≥90% of the 64 resolve to OpenAlex/Crossref IDs.*
-- [ ] **1.6** `retrieval/references.py`: fill reference lists per article from OpenAlex + Crossref (+ OpenCitations if needed); report coverage. *Done when reference coverage for the 64 reviews is materially > the spike's 16/64.*
+- [ ] **1.6** `retrieval/references.py`: fill reference lists per article from OpenAlex + Crossref (+ OpenCitations if needed); report coverage. **Note:** LL&T deposits no references and CALICO ~none → for the co-citation layer, **backfill the ~23 LL&T/CALICO review reference lists from PDFs** (small N). *Done when reference coverage for the 64 reviews is materially > the spike's 16/64.*
 - [ ] **1.7** Extend retrieval to **2024 (complete) + 2025** across all sources. *Done when the merged dataset spans 2012–2025.*
 - [ ] **1.8** `retrieval/validate_toc.py`: compare merged set to journal tables of contents → coverage %. *Done when we can state the coverage number (the "~100%?" answer) → addresses RQ1 counts.*
 - [ ] **1.9** **Coverage-validation test (Kasumi deliverable):** run multi-source retrieval over **2012–2023** and compare against (a) the known ~1,301-article population and (b) the 64 gold reviews; report article-level recovery % and **list any manual `KJ` additions not independently recovered** (validates her manual additions). *Done when we can hand Kasumi a recovery-rate table for 2012–2023.*
