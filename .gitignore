@@ -7,3 +7,6 @@ __pycache__/
 .venv/
 venv/
 env/
+
+# Spike scratch output (superseded by the 1.5 DOI matcher)
+data/feasibility_openalex.json
