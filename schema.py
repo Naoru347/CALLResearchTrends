@@ -47,6 +47,7 @@ class Record:
     references: List[str] = field(default_factory=list)  # cited work ids
     cited_by_count: Optional[int] = None
     concepts: List[Concept] = field(default_factory=list)
+    subject: List[str] = field(default_factory=list)  # controlled descriptors (ERIC)
     source: str = "openalex"             # which adapter produced this record
     raw_id: Optional[str] = None         # full source url/id, for traceability
 

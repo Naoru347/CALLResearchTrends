@@ -57,6 +57,13 @@ except ImportError:  # pragma: no cover - exercised only without rapidfuzz
 # Lower number = preferred source when reconciling fields.
 SOURCE_PRIORITY = {"openalex": 0, "crossref": 1, "eric": 2}
 
+# DOI-less records (chiefly ERIC) join via the fuzzy fallback. ERIC is coded by
+# issue year while OpenAlex/Crossref index by the earlier online-first year, so a
+# strict same-year match strands ~half of ERIC's records as duplicate standalones
+# (verified: 10/14 unmerged CALL-2013 ERIC rows were exact-title twins one year
+# off). Allow this much drift; the strict title threshold remains the real guard.
+FUZZY_YEAR_WINDOW = 3
+
 # Fields back-filled from a lower-priority source only when the winner's is empty.
 _SCALAR_FIELDS = ("doi", "title", "abstract", "year", "journal", "issn",
                   "cited_by_count")
@@ -120,6 +127,9 @@ def _combine(records: List[Record]) -> Record:
             merged.references = list(other.references)
         if not merged.concepts and other.concepts:
             merged.concepts = copy.deepcopy(other.concepts)
+        # Subject descriptors come from ERIC (openalex/crossref leave them empty).
+        if not merged.subject and other.subject:
+            merged.subject = list(other.subject)
     merged.doi = normalize_doi(merged.doi)
     # Provenance, de-duplicated and in priority order.
     seen = []
@@ -139,7 +149,8 @@ def _best_fuzzy_match(rec: Record, pool: List[Record],
         return None
     best, best_score = None, threshold
     for cand in pool:
-        if rec.year and cand.year and rec.year != cand.year:
+        if rec.year and cand.year and \
+                abs(rec.year - cand.year) > FUZZY_YEAR_WINDOW:
             continue
         score = _title_ratio(t, _norm_title(cand.title))
         if score >= best_score:
