@@ -1,0 +1,77 @@
+group,subgroup,source,recovered,n,pct
+overall,all,openalex,1295,1301,99.5
+overall,all,crossref,1283,1301,98.6
+overall,all,eric,883,1301,67.9
+overall,all,merged,1298,1301,99.8
+journal,CALICO Journal,openalex,206,210,98.1
+journal,CALICO Journal,crossref,194,210,92.4
+journal,CALICO Journal,eric,121,210,57.6
+journal,CALICO Journal,merged,209,210,99.5
+journal,Computer Assisted Language Learning,openalex,531,531,100.0
+journal,Computer Assisted Language Learning,crossref,531,531,100.0
+journal,Computer Assisted Language Learning,eric,525,531,98.9
+journal,Computer Assisted Language Learning,merged,531,531,100.0
+journal,Language Learning & Technology,openalex,335,337,99.4
+journal,Language Learning & Technology,crossref,335,337,99.4
+journal,Language Learning & Technology,eric,24,337,7.1
+journal,Language Learning & Technology,merged,335,337,99.4
+journal,ReCALL,openalex,223,223,100.0
+journal,ReCALL,crossref,223,223,100.0
+journal,ReCALL,eric,213,223,95.5
+journal,ReCALL,merged,223,223,100.0
+year,2012,openalex,93,93,100.0
+year,2012,crossref,93,93,100.0
+year,2012,eric,89,93,95.7
+year,2012,merged,93,93,100.0
+year,2013,openalex,102,105,97.1
+year,2013,crossref,102,105,97.1
+year,2013,eric,64,105,61.0
+year,2013,merged,105,105,100.0
+year,2014,openalex,94,94,100.0
+year,2014,crossref,82,94,87.2
+year,2014,eric,65,94,69.1
+year,2014,merged,94,94,100.0
+year,2015,openalex,92,94,97.9
+year,2015,crossref,92,94,97.9
+year,2015,eric,45,94,47.9
+year,2015,merged,92,94,97.9
+year,2016,openalex,137,137,100.0
+year,2016,crossref,137,137,100.0
+year,2016,eric,84,137,61.3
+year,2016,merged,137,137,100.0
+year,2017,openalex,103,104,99.0
+year,2017,crossref,103,104,99.0
+year,2017,eric,59,104,56.7
+year,2017,merged,103,104,99.0
+year,2018,openalex,98,98,100.0
+year,2018,crossref,98,98,100.0
+year,2018,eric,59,98,60.2
+year,2018,merged,98,98,100.0
+year,2019,openalex,88,88,100.0
+year,2019,crossref,88,88,100.0
+year,2019,eric,59,88,67.0
+year,2019,merged,88,88,100.0
+year,2020,openalex,97,97,100.0
+year,2020,crossref,97,97,100.0
+year,2020,eric,69,97,71.1
+year,2020,merged,97,97,100.0
+year,2021,openalex,103,103,100.0
+year,2021,crossref,103,103,100.0
+year,2021,eric,74,103,71.8
+year,2021,merged,103,103,100.0
+year,2022,openalex,163,163,100.0
+year,2022,crossref,163,163,100.0
+year,2022,eric,128,163,78.5
+year,2022,merged,163,163,100.0
+year,2023,openalex,125,125,100.0
+year,2023,crossref,125,125,100.0
+year,2023,eric,88,125,70.4
+year,2023,merged,125,125,100.0
+origin,EJ,openalex,946,951,99.5
+origin,EJ,crossref,935,951,98.3
+origin,EJ,eric,706,951,74.2
+origin,EJ,merged,949,951,99.8
+origin,KJ,openalex,349,350,99.7
+origin,KJ,crossref,348,350,99.4
+origin,KJ,eric,177,350,50.6
+origin,KJ,merged,349,350,99.7

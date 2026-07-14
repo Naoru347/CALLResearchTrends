@@ -10,3 +10,6 @@ env/
 
 # Spike scratch output (superseded by the 1.5 DOI matcher)
 data/feasibility_openalex.json
+
+# Local API-response cache (coverage_report.py; re-fetched on demand)
+data/cache/
