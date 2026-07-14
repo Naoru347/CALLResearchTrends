@@ -97,7 +97,8 @@ def _record_from_dict(d: dict) -> Record:
     return Record(
         id=d.get("id"), doi=d.get("doi"), title=d.get("title"),
         abstract=d.get("abstract"), year=d.get("year"), journal=d.get("journal"),
-        issn=d.get("issn"), authorships=auths, references=d.get("references", []),
+        issn=d.get("issn"), type=d.get("type"),
+        authorships=auths, references=d.get("references", []),
         cited_by_count=d.get("cited_by_count"), concepts=concepts,
         subject=d.get("subject", []), source=d.get("source", ""),
         raw_id=d.get("raw_id"),

@@ -43,6 +43,9 @@ class Record:
     year: Optional[int] = None
     journal: Optional[str] = None
     issn: Optional[str] = None           # linking ISSN (issn_l) where available
+    type: Optional[str] = None           # OpenAlex/Crossref work type: "article",
+    #    "review", "paratext" (front/back matter), "editorial", "erratum", …
+    #    — drives the research-vs-front-matter curation in validate_toc (1.8).
     authorships: List[Authorship] = field(default_factory=list)
     references: List[str] = field(default_factory=list)  # cited work ids
     cited_by_count: Optional[int] = None

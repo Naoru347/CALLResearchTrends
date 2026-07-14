@@ -31,7 +31,7 @@ MAILTO = "joshua.paiz@gmail.com"
 SELECT = ",".join([
     "id", "doi", "title", "display_name", "publication_year",
     "abstract_inverted_index", "authorships", "referenced_works",
-    "cited_by_count", "concepts", "primary_location",
+    "cited_by_count", "concepts", "primary_location", "type",
 ])
 
 # The four in-scope journals (System dropped — PLAN task 0.5). Print ISSN is
@@ -134,6 +134,7 @@ def map_work(w: dict) -> Record:
         year=w.get("publication_year"),
         journal=src.get("display_name"),
         issn=src.get("issn_l"),
+        type=w.get("type"),
         authorships=authorships,
         references=[_short_id(r) for r in (w.get("referenced_works") or [])],
         cited_by_count=w.get("cited_by_count"),

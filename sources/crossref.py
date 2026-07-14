@@ -135,6 +135,7 @@ def map_work(item: dict) -> Record:
         year=_year(item),
         journal=_first(item.get("container-title")),
         issn=_first(item.get("ISSN")),
+        type=item.get("type"),          # e.g. "journal-article", "book-review"
         authorships=authorships,
         references=_ref_dois(item.get("reference")),
         cited_by_count=item.get("is-referenced-by-count"),

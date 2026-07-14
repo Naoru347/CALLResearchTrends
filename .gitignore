@@ -14,5 +14,6 @@ data/feasibility_openalex.json
 # Local API-response cache (coverage_report.py; re-fetched on demand)
 data/cache/
 
-# Merged corpus — large + fully reproducible from retrieval/build_corpus.py
+# Merged corpus — large + fully reproducible (build_corpus.py / validate_toc.py)
 data/corpus_2012-2025.json
+data/corpus_research_2012-2025.json

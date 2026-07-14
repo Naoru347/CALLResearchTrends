@@ -66,7 +66,7 @@ FUZZY_YEAR_WINDOW = 3
 
 # Fields back-filled from a lower-priority source only when the winner's is empty.
 _SCALAR_FIELDS = ("doi", "title", "abstract", "year", "journal", "issn",
-                  "cited_by_count")
+                  "type", "cited_by_count")
 
 
 # --------------------------------------------------------------------------- #
