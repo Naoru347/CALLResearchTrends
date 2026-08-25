@@ -1,0 +1,458 @@
+node_id,cluster,freq,betweenness,year,first_author,title,doi
+W2285453998,0,16,0.25939,2021,Nasiru Muhammad,Language Learning with Technology,10.1007/978-981-16-2697-5
+W2128389066,4,14,0.15718,2012,Ewa Golonka,Technologies for foreign language learning: a review of technology types and their effectiveness,10.1080/09588221.2012.700315
+W4247985956,5,11,0.10798,2013,Jack Burston,Language Learning Technology,10.17161/iallt.v43i2.8528
+W2006181802,4,10,0.09165,2000,John M. Norris,Effectiveness of L2 Instruction: A Research Synthesis and Quantitative Meta‐analysis,10.1111/0023-8333.00136
+W2116341363,4,10,0.02361,2004,Yong Zhao,Recent Developments in Technology and Language Learning,10.1558/cj.v21i1.7-27
+W2158146039,4,10,0.02809,2013,Maja Grgurović,A meta-analysis of effectiveness studies on computer technology-supported language learning,10.1017/s0958344013000013
+W612372977,4,10,0.05353,2000,Mark W. Lipsey,Practical Meta-Analysis,
+W2049396708,4,8,0.03922,2013,Yi‐hui Chiu,Computer‐assisted second language vocabulary instruction: A meta‐analysis,10.1111/j.1467-8535.2012.01342.x
+W2103620863,4,8,0.00545,2006,Alan Taylor,The Effects of CALL Versus Traditional L1 Glosses on L2 Reading Comprehension,10.1558/cj.v23i2.309-318
+W2153093261,4,8,0.00334,2008,Lee B. Abraham,Computer-mediated glosses in second language reading comprehension and vocabulary learning: A meta-analysis,10.1080/09588220802090246
+W2610881013,4,8,0.05237,2016,Deborah Healey,Language learning and technology,10.4324/9781315657899.ch1
+W2052510752,4,7,0.00466,2010,Alan Taylor,CALL-Based Versus Paper-Based Glosses,10.11139/cj.27.1.147-160
+W2097217317,1,7,0.00860,2011,Shannon Sauro,SCMC for SLA,10.11139/cj.28.2.369-391
+W2099079635,5,7,0.11972,2009,Steven L. Thorne,"Second Language Use, Socialization, and Learning in Internet Interest Communities and Online Gaming",10.1111/j.1540-4781.2009.00974.x
+W2101312074,4,7,0.00363,,,,
+W1660961223,1,6,0.01445,2010,Shaofeng Li,The Effectiveness of Corrective Feedback in SLA: A Meta‐Analysis,10.1111/j.1467-9922.2010.00561.x
+W2000395266,4,6,0.03607,2014,Güler Sıla Duman,Research trends in mobile assisted language learning from 2000 to 2012,10.1017/s0958344014000287
+W2021483299,1,6,0.00150,2003,María J. de la Fuente,Is SLA Interactionist Theory Relevant to CALL? A Study on the Effects of Computer-Mediated Interaction in L2 Vocabulary Acquisition,10.1076/call.16.1.47.15526
+W2093573400,4,6,0.03989,2014,Jack Burston,Twenty years of MALL project implementation: A meta-analysis of learning outcomes,10.1017/s0958344014000159
+W2135943618,6,6,0.02180,1978,L. S. Vygotsky,Mind in Society: The Development of Higher Psychological Processes,
+W2189042185,1,6,0.00908,2013,Wei‐Chen Lin,The Effects of Text-Based SCMC on SLA: A Meta Analysis,10.64152/10125/44327
+W2606099023,3,6,0.01970,2017,Rustam Shadiev,Review of research on mobile language learning in authentic environments,10.1080/09588221.2017.1308383
+W4285719527,1,6,0.04490,,,,
+W2006546769,1,5,0.02926,1979,Robert Rosenthal,The file drawer problem and tolerance for null results.,10.1037/0033-2909.86.3.638
+W2012522902,1,5,0.00681,1995,Richard G. Kern,Restructuring Classroom Interaction with Networked Computers: Effects on Quantity and Characteristics of Language Production,10.1111/j.1540-4781.1995.tb05445.x
+W2030773199,1,5,0.00969,2005,Uschi Felix,What do meta-analyses tell us about CALL effectiveness?,10.1017/s0958344005000923
+W2035804293,5,5,0.04933,2014,Paige Ware,Telecollaboration in the secondary language classroom: case study of adolescent interaction and pedagogical integration,10.1080/09588221.2014.961481
+W2100564957,5,5,0.02116,2003,Julie A. Belz,Linguistic perspectives on the development of intercultural competence in telecollaboration,10.64152/10125/25201
+W2104575278,1,5,0.00115,2003,J. Scott Payne,"Developing L2 Oral Proficiency through Synchronous CMC: Output, Working Memory, and Interlanguage Development",10.1558/cj.v20i1.7-32
+W2106152692,1,5,0.02067,2006,Michael Fitze,Discourse and Participation in ESL Face-to-Face and Written Electronic Conferences,10.64152/10125/44047
+W2107031757,4,5,0.00840,1990,Jacob Cohen,Statistical power analysis for the behavioral sciences,10.1016/0198-9715(90)90050-4
+W2156257627,1,5,0.00286,2003,Zsuzsanna Ittzés Abrams,The Effect of Synchronous and Asynchronous CMC on Oral Performance in German,10.1111/1540-4781.00184
+W2284787387,5,5,0.01435,2005,Paige Ware,"""Missed"" communication in online communication: Tensions in a german-american telecollaboration",10.64152/10125/44020
+W2601164739,5,5,0.04933,2010,Sarah Guth,Telecollaboration 2.0,10.3726/978-3-0351-0013-6
+W2963587667,6,5,0.02260,2019,Di Zou,Digital game-based vocabulary learning: where are we and where are we going?,10.1080/09588221.2019.1640745
+W401119658,4,5,0.00553,2006,John M. Norris,Synthesizing Research on Language Learning and Teaching,10.1075/lllt.13
+W4300870773,4,5,0.00341,1989,Keith E. Muller,Statistical Power Analysis for the Behavioral Sciences,10.2307/1270020
+W71228264,4,5,0.00582,2021,Michael Borenstein,Introduction to Meta‐Analysis,10.1002/9781119558378
+W12706995,1,4,0.00723,2000,Robert R. Blake,Computer mediated communication: A window on L2 Spanish interlanguage,10.64152/10125/25089
+W1589797235,4,4,0.00515,2012,Dorothy M. Chun,Replication Studies in CALL Research,10.11139/cj.29.4.591-600
+W1630033293,4,4,0.00343,2002,Min Liu,A Look at the Research on Computer-Based Technology Use in Second Language Learning,10.1080/15391523.2002.10782348
+W1910752317,4,4,0.00134,2015,Nicole Ziegler,SYNCHRONOUS COMPUTER-MEDIATED COMMUNICATION AND INTERACTION,10.1017/s027226311500025x
+W1977822969,5,4,0.00106,2014,Maria Angelova,"Using an online collaborative project between American and Chinese students to develop ESL teaching skills, cross-cultural awareness and language skills",10.1080/09588221.2014.907320
+W1979636474,6,4,0.01129,2010,Linda Bradley,Rationalities of collaboration for language learning in a wiki,10.1017/s0958344010000108
+W1980566742,1,4,0.00040,2004,Bryan Smith,COMPUTER-MEDIATED NEGOTIATED INTERACTION AND LEXICAL ACQUISITION,10.1017/s027226310426301x
+W1990773037,4,4,0.00694,2014,Jack Burston,MALL: the pedagogical challenges,10.1080/09588221.2014.914539
+W1996699736,2,4,0.00682,2014,Jacobijn Sandberg,The added value of a gaming context and intelligent adaptation for a mobile learning application for vocabulary learning,10.1016/j.compedu.2014.03.006
+W2008426906,1,4,0.00096,2010,Frederick L. Oswald,Meta-analysis in Second Language Research: Choices and Challenges,10.1017/s0267190510000115
+W2010117824,5,4,0.00313,2011,Dorothy M. Chun,Developing Intercultural Communicative Competence through Online Exchanges,10.11139/cj.28.2.392-419
+W2017727824,1,4,0.01508,1997,Mark Warschauer,Computer‐Mediated Collaborative Learning: Theory and Practice,10.1111/j.1540-4781.1997.tb05514.x
+W2035151721,1,4,0.00151,2009,Christopher Blake,Potential of Text‐Based Internet Chats for Improving Oral Fluency in a Second Language,10.1111/j.1540-4781.2009.00858.x
+W2042957510,2,4,0.02082,2008,Jim Ranalli,Learning English with The Sims: exploiting authentic computer simulation games for L2 learning,10.1080/09588220802447859
+W2060208839,7,4,0.00335,2009,Robert O’Dowd,Critical issues in telecollaborative task design,10.1080/09588220902778369
+W2078035855,5,4,0.00354,2014,María Camino Bueno Alastuey,Matching linguistic and pedagogical objectives in a telecollaboration project: a case study,10.1080/09588221.2014.904360
+W2080200130,4,4,0.00152,2012,Yi‐hui Chiu,The relative effectiveness of digital game‐based learning types in English as a foreign language setting: A meta‐analysis,10.1111/j.1467-8535.2012.01295.x
+W2088429824,6,4,0.01747,2003,Jun Liu,The effect and affect of peer review in electronic versus traditional modes on L2 writing,10.1016/s1475-1585(03)00025-0
+W2090317907,2,4,0.05294,2007,Chih‐Ming Chen,Personalized mobile English vocabulary learning system based on item response theory and learning memory cycle,10.1016/j.compedu.2007.06.011
+W2098795077,6,4,0.02951,2014,Yu-Chun Wang,Promoting collaborative writing through wikis: a new approach for advancing innovative and active learning in an ESP context,10.1080/09588221.2014.881386
+W2109217363,5,4,0.00968,2003,Steven L. Thorne,Artifacts and cultures-of-use in intercultural communication,10.64152/10125/25200
+W2110425507,4,4,0.00013,2003,Stephen Bax,"CALL—past, present and future",10.1016/s0346-251x(02)00071-4
+W2112451767,5,4,0.02324,2010,Meei‐Ling Liaw,Understanding telecollaboration through an analysis of intercultural discourse,10.1080/09588220903467301
+W2121622064,6,4,0.00459,2007,Mei-ching Ho,Face-to-face and Computer-mediated Peer Review in EFL Writing,10.1558/cj.v24i2.269-290
+W2126644066,1,4,0.00151,2006,Shawn Loewen,Corrective feedback in the chatroom: An experimental study,10.1080/09588220600803311
+W2127825700,1,4,0.00619,2009,Mark Peterson,Learner interaction in synchronous CMC: a sociocultural perspective,10.1080/09588220903184690
+W2129420556,7,4,0.00958,2011,Victoria Antoniadou,Using Activity Theory to understand the contradictions in an online transatlantic collaboration between student-teachers of English as a Foreign Language,10.1017/s0958344011000164
+W2130588795,6,4,0.01582,2009,Greg Kessler,Student-initiated attention to form in wiki-based collaborative writing,10.64152/10125/44169
+W2139677870,4,4,0.00718,2014,Huifen Lin,Establishing an empirical link between computer-mediated communication (CMC) and SLA: A meta-analysis of the research,10.64152/10125/44387
+W2146987473,7,4,0.03539,2005,Paige Ware,Toward an Intercultural Stance: Teaching German and English through Telecollaboration,10.1111/j.1540-4781.2005.00274.x
+W2166701419,1,4,0.00792,2008,Uschi Felix,The unreasonable effectivness of CALL: What have we learned in two decades of research?,10.1017/s0958344008000323
+W2242406038,5,4,0.02052,2006,Robert O’Dowd,Understanding and Working with ‘Failed Communication’ in Telecollaborative Exchanges,10.1558/cj.v23i3.623-642
+W2280298703,0,4,0.00594,2016,Jun Chen Hsieh,Using the flipped classroom to enhance EFL learning,10.1080/09588221.2015.1111910
+W2416024065,0,4,0.00290,2016,"Farr, Fiona 1971-",The Routledge Handbook of Language Learning and Technology,10.4324/9781315657899
+W2462189893,7,4,0.00958,2016,Robert O’Dowd,Emerging Trends and New Directions in Telecollaborative Learning,10.1558/cj.v33i3.30747
+W2489111096,1,4,0.00592,2004,John Hunter,Methods of Meta-Analysis,10.4135/9781412985031
+W2589361247,0,4,0.00038,2017,Aliye Karabulut‐Ilgu,A systematic review of research on the flipped learning method in engineering education,10.1111/bjet.12548
+W2782253486,0,4,0.04308,2018,Jun Wang,Enhancing beginner learners’ oral proficiency in a flipped Chinese foreign language classroom,10.1080/09588221.2017.1417872
+W2915317332,0,4,0.00244,2019,Zeynep Turan,Flipped classroom in English language teaching: a systematic review,10.1080/09588221.2019.1584117
+W2998940246,6,4,0.01136,2020,Rustam Shadiev,Review of Studies on Technology-Enhanced Language Learning and Teaching,10.3390/su12020524
+W3004904185,6,4,0.00483,2020,Xieling Chen,Fifty years of British Journal of Educational Technology : A topic modeling based bibliometric perspective,10.1111/bjet.12907
+W3008259327,6,4,0.00483,2020,Xieling Chen,Detecting latent topics and trends in educational technologies over four decades using structural topic modeling: A retrospective of all volumes of Computers & Education,10.1016/j.compedu.2020.103855
+W3014686280,6,4,0.00483,2020,Ruofei Zhang,"Types, purposes, and effectiveness of state-of-the-art technologies for second and foreign language learning",10.1080/09588221.2020.1744666
+W34578900,4,4,0.00454,1996,Michael H. Long,The Role of the Linguistic Environment in Second Language Acquisition,10.1016/b978-012589042-7/50015-3
+W4245961435,6,4,0.00543,1991,Jean Lave,Situated Learning,10.1017/cbo9780511815355
+W4297918764,4,4,0.00137,2009,Michael Borenstein,Introduction to Meta‐Analysis,10.1002/9780470743386
+W53007196,1,4,0.00151,2004,Claudia Kost,"An investigation of the effects of synchronous computer-mediated communication (CMC) on interlanguage development in beginning learners of German: Accuracy, proficiency, and communication strategies",
+W637063676,1,4,0.00151,2009,Carlos A. Sequeira,Synchronous computer mediated communication and second language proficiency,
+W113990436,1,3,0.00136,2009,Show-Mei Lin,How computer -mediated communication affects ELL students' writing processes and writing performance,
+W135460364,6,3,0.00029,1994,James P. Lantolf,Vygotskian Approaches to Second Language Research,
+W1420162645,4,3,0.00001,2017,Harris Cooper,Research Synthesis and Meta-Analysis: A Step-by-Step Approach,10.4135/9781071878644
+W1421807761,5,3,0.00243,2006,Julie A. Belz,Internet-mediated intercultural foreign language education,
+W1445703947,4,3,0.00007,2015,Huifen Lin,A meta-synthesis of empirical research on the effectiveness of computer-mediated communication (CMC) in SLA,10.64152/10125/44419
+W1538959503,2,3,0.01486,2012,Murat Saran,Mobile Language Learning Contribution of Multimedia Messages via Mobile Phones in Consolidating Vocabulary,
+W1546098095,4,3,0.00006,1982,,Meta-analysis in social research,10.1016/0149-7189(82)90011-8
+W1568811825,4,3,0.00456,2012,Olga Viberg,Mobile Assisted Language Learning : A Literature Review,
+W1791587663,4,3,0.00108,1989,Fred D. Davis,"Perceived Usefulness, Perceived Ease of Use, and User Acceptance of Information Technology",10.2307/249008
+W1833950937,2,3,0.00242,2015,Yao-Ting Sung,How effective are mobile devices for language learning? A meta-analysis,10.1016/j.edurev.2015.09.001
+W1919004637,5,3,0.00988,2007,Li Jin,Intercultural Learning via Instant Messenger Interaction,10.1558/cj.v24i2.291-312
+W1949733284,3,3,0.00088,2015,Tae Youn Ahn,User experience of a mobile speaking application with automatic speech recognition for EFL learning,10.1111/bjet.12354
+W1972867646,5,3,0.00098,2013,Robert O’Dowd,The competences of the telecollaborative teacher,10.1080/09571736.2013.853374
+W1973944591,1,3,0.00136,2008,Gillian Lord,Podcasting Communities and Second Language Pronunciation,10.1111/j.1944-9720.2008.tb03297.x
+W1978558298,4,3,0.00875,1994,Teresa Pica,"Research on Negotiation: What Does It Reveal About Second‐Language Learning Conditions, Processes, and Outcomes?",10.1111/j.1467-1770.1994.tb01115.x
+W1979497802,1,3,0.00136,2007,Ali Farhan AbuSeileek,Cooperative vs. Individual Learning of Oral Skills in a Call Environment,10.2478/v10010-007-0001-8
+W1982070737,1,3,0.00203,1976,Gene V. Glass,"Primary, Secondary, and Meta-Analysis of Research",10.3102/0013189x005010003
+W1988896469,2,3,0.00000,2011,Wu‐Yuin Hwang,Users’ familiar situational contexts facilitate the practice of EFL in elementary schools with mobile devices,10.1080/09588221.2011.639783
+W2009544122,4,3,0.00006,2010,Yo In’nami,Database Selection Guidelines for Meta‐Analysis in Applied Linguistics,10.5054/tq.2010.215253
+W2013237365,1,3,0.00136,2011,María Camino Bueno Alastuey,Perceived benefits and drawbacks of synchronous voice-based computer-mediated communication in the foreign language classroom,10.1080/09588221.2011.574639
+W2013657877,6,3,0.00311,2010,Greg Kessler,Developing collaborative autonomous learning abilities in computer mediated language learning: attention to meaning among students in wiki space,10.1080/09588220903467335
+W2019675160,4,3,0.00013,2005,Uschi Felix,Analysing Recent CALL Effectiveness Research—Towards a Common Agenda,10.1080/09588220500132274
+W2021169540,5,3,0.00153,2014,Jen Jun Chen,Promoting cross-cultural understanding and language use in research-oriented Internet-mediated intercultural exchange,10.1080/09588221.2014.937441
+W2033538335,5,3,0.00090,2009,Bryan Smith,The Evaluation of Scholarly Activity in Computer‐Assisted Language Learning,10.1111/j.1540-4781.2009.00978.x
+W20369611,2,3,0.01486,2006,George M. Chinnery,Going to the MALL: Mobile Assisted Language Learning,10.64152/10125/44040
+W2059708448,4,3,0.00499,2011,Gwo‐Jen Hwang,Research trends in mobile and ubiquitous learning: a review of publications in selected journals from 2001 to 2010,10.1111/j.1467-8535.2011.01183.x
+W2067293315,0,3,0.00038,2014,Hsiu‐Ting Hung,Flipping the classroom for English language learners to foster active learning,10.1080/09588221.2014.967701
+W2068700735,2,3,0.00027,2014,Jack Burston,The Reality of MALL: Still on the Fringes,10.11139/cj.31.1.103-125
+W2069256637,1,3,0.00081,2010,Recep Şahin Arslan,How can the use of blog software facilitate the writing process of English language learners?,10.1080/09588221.2010.486575
+W2069717109,1,3,0.00087,2004,David Coniam,Internet Relay Chat as a tool in the autonomous development of ESL learners' English language ability: an exploratory study,10.1016/j.system.2004.03.001
+W2071241045,6,3,0.00155,2009,Hsien‐Chin Liou,Training effects on computer-mediated peer review,10.1016/j.system.2009.01.005
+W2075509776,2,3,0.00000,1990,R. W. SCHMIDT,The Role of Consciousness in Second Language Learning1,10.1093/applin/11.2.129
+W2092002315,0,3,0.00003,2002,Neomy Storch,Patterns of Interaction in ESL Pair Work,10.1111/1467-9922.00179
+W2095464938,1,3,0.00028,2011,Yu‐Fen Yang,Engaging students in an online situated language learning environment,10.1080/09588221.2010.538700
+W2095715612,5,3,0.00153,2012,Theresa Schenker,Intercultural Competence and Cultural Learning Through Telecollaboration,10.11139/cj.29.3.449-470
+W2096505537,5,3,0.00142,2011,Stephan Guth,Developing multiliteracies in ELT through telecollaboration,10.1093/elt/ccr027
+W2103257703,5,3,0.00098,2015,Robert O’Dowd,Supporting in-service language educators in learning to telecollaborate,10.64152/10125/44402
+W2106432327,6,3,0.00421,2011,Mimi Li,Patterns of computer-mediated interaction in small writing groups using wikis,10.1080/09588221.2011.631142
+W2112773464,1,3,0.00082,2008,Bryan Smith,Methodological hurdles in capturing CMC data: The case of the missing self-repair,10.64152/10125/44132
+W2114282361,2,3,0.01295,2001,Paul Nation,Learning Vocabulary in Another Language,10.1017/cbo9781139524759
+W2116619373,1,3,0.00136,2005,Lisa Marie Volle,Analyzing oral skills in voice e-mail and online interviews,10.64152/10125/44036
+W2118127037,1,3,0.00254,2006,Terry Fellner,Developing writing fluency and lexical complexity with blogs,10.29140/jaltcall.v2n1.19
+W2129914428,5,3,0.00153,2012,Francesca Helm,Promoting dialogue or hegemonic practice? Power issues in telecollaboration,10.64152/10125/44289
+W2131004925,0,3,0.01043,2013,Caroline Steel,Language students and their technologies: Charting the evolution 2006–2011,10.1017/s0958344013000128
+W2132136147,1,3,0.00136,2008,Robert R. Blake,"Measuring oral proficiency in distance, face-to-face, and blended classrooms",10.64152/10125/44158
+W2133362688,1,3,0.00136,2011,María Camino Bueno Alastuey,Synchronous-Voice Computer-Mediated Communication,10.11139/cj.28.1.1-20
+W2133451174,6,3,0.00062,2012,Greg Kessler,Collaborative writing among second language learners in academic web-based projects,10.64152/10125/44276
+W2134042738,1,3,0.00008,2007,Hui‐Fang Shang,An exploratory study of e-mail application on FL writing performance,10.1080/09588220601118479
+W2135815873,4,3,0.00121,2005,Patricia M. Thornton,Using mobile phones in English education in Japan,10.1111/j.1365-2729.2005.00129.x
+W2137579285,5,3,0.00117,2011,Kristi Jáuregi,Verbal interaction in Second Life: towards a pedagogic framework for task design,10.1080/09588221.2010.538699
+W2140114346,1,3,0.00000,2006,REGINA HAMPEL,Rethinking task design for the digital age: A framework for language teaching and learning in a synchronous online environment,10.1017/s0958344006000711
+W2140417336,5,3,0.00407,2003,Robert O’Dowd,"Understanding the ""Other Side"": Intercultural learning in a Spanish-English e-mail exchange",10.64152/10125/25202
+W2140649304,4,3,0.00000,2009,Nina Garrett,Computer‐Assisted Language Learning Trends and Issues Revisited: Integrating Innovation,10.1111/j.1540-4781.2009.00969.x
+W2143853905,6,3,0.00532,2014,Zelilha Aydin,Using wikis to promote collaborative EFL writing,
+W2144333509,2,3,0.00875,2011,Ting Wu,Ubiquitous English Learning System with Dynamic Personalized Guidance of Learning Portfolio,
+W2150873308,1,3,0.00136,2006,Ming-Lung Yang,"Exploring Taiwanese EFL students' responses to synchronous CMC: Effects on language use, learning and transfer, and perceptions",
+W2153126618,6,3,0.00054,2011,Ruby Vurdien,Enhancing writing skills through blogging in an advanced English as a Foreign Language class in Spain,10.1080/09588221.2011.639784
+W2156112062,2,3,0.01486,2008,Agnes Kukulska‐Hulme,An overview of mobile assisted language learning: From content delivery to supported collaboration and interaction,10.1017/s0958344008000335
+W2156692108,6,3,0.00011,2010,Idoia Elola,Collaborative writing: fostering foreign language and writing conventions development,10.64152/10125/44226
+W2157817607,7,3,0.00000,2012,Pauline Ernest,Online teacher development: collaborating in a virtual learning environment,10.1080/09588221.2012.667814
+W2160227775,1,3,0.00022,2009,Maki Hirotani,Synchronous Versus Asynchronous CMC and Transfer to Japanese Oral Performance,10.1558/cj.v26i2.413-438
+W2162825428,4,3,0.00247,2011,Ernesto Macaro,A systematic review of CALL in English as a second language: Focus on primary and secondary education,10.1017/s0261444811000395
+W2164715050,1,3,0.00203,2011,Zeynep G. Aytug,"Revealed or Concealed? Transparency of Procedures, Decisions, and Judgment Calls in Meta-Analyses",10.1177/1094428111403495
+W2167172530,1,3,0.00136,2012,Yu‐Chih Sun,Examining the effectiveness of extensive speaking practice via voice blogs in a foreign language learning context,10.11139/cj.29.3.494-506
+W2172192575,1,3,0.00040,2005,Julie M. Sykes,Synchronous CMC and Pragmatic Development,10.1558/cj.v22i3.399-431
+W2202754044,1,3,0.00136,2007,Teresa Franklin,An empirical study of using internet-based desktop videoconferencing in an efl setting,
+W2214217453,2,3,0.00047,2015,José Ramón Calvo‐Ferrer,Educational games as stand‐alone learning tools and their motivational effect on L 2 vocabulary acquisition and perceived learning gains,10.1111/bjet.12387
+W2230558797,1,3,0.00136,2010,王茜儀,A Study Comparing the Effects of Synchronous CMC and FTF Interaction on L2 Oral Proficiency Development for Students with Various Working Memory Capacities,
+W2260508836,2,3,0.00103,2013,Jack Burston,Mobile-assisted language learning: A selected annotated bibliography of implementation studies 1994–2012,10.64152/10125/44344
+W2276432644,1,3,0.00136,2003,Ooyoung Che Pyun,Effects of Networked Language Learning: A Comparison Between Synchronous Online Discussions and Face-To-Face Discussions,
+W2279613384,0,3,0.00341,2015,Ana Gimeno Sanz,Moving a step further from “integrative CALL”. What's to come?,10.1080/09588221.2015.1103271
+W2295305008,6,3,0.01039,2016,Dawn Bikowski,Effects of web-based collaborative writing on individual L2 writing development,10.64152/10125/44447
+W2336749301,7,3,0.00319,2016,Carolin Fuchs,“Are you able to access this website at all?” – team negotiations and macro-level challenges in telecollaboration,10.1080/09588221.2016.1167091
+W2474261256,3,3,0.00962,2016,Daniel A. Castañeda,Use of a game-like application on a mobile device to improve accuracy in conjugating Spanish verbs,10.1080/09588221.2016.1197950
+W2501918302,5,3,0.00009,2004,Leo van Lier,The Ecology and Semiotics of Language Learning,10.1007/1-4020-7912-5
+W2521922187,5,3,0.00011,2016,,Online Intercultural Exchange,10.4324/9781315678931
+W2531464102,0,3,0.00000,2016,Hsiu‐Ting Hung,Clickers in the flipped classroom: bring your own device (BYOD) to promote student learning,10.1080/10494820.2016.1240090
+W2532998630,7,3,0.00000,2016,María Camino Bueno Alastuey,Telecollaboration to Improve CLIL and TPACK Knowledge: Aid or Hindrance?,10.15581/004.31.117-138
+W2548739783,4,3,0.00104,2016,Luke Plonsky,The CALL-SLA interface: Insights from a second-order synthesis,10.64152/10125/44459
+W2559362352,0,3,0.00876,2016,Hsueh‐Hua Chuang,Which students benefit most from a flipped classroom approach to language learning?,10.1111/bjet.12530
+W2612726422,0,3,0.00038,2017,Wen‐Chi Wu,Creating an Online Learning Community in a Flipped Classroom to Enhance EFL Learners' Oral Proficiency.,
+W2613372258,6,3,0.00347,2015,Minjie Xing,Collaborative tasks in wiki-based environment in EFL learning,
+W2725356355,0,3,0.00038,2017,Hsiu‐Ting Hung,Language Teaching and Technology Forum: The Integration of a Student Response System in Flipped Classrooms.,
+W2753974104,6,3,0.00817,2017,Maribel Montero Perez,Vocabulary learning through viewing video: the effect of two enhancement techniques,10.1080/09588221.2017.1375960
+W2759877309,3,3,0.00962,2017,Jason R. Rachels,The effects of a mobile gamification app on elementary students’ Spanish achievement and self-efficacy,10.1080/09588221.2017.1382536
+W2775685299,7,3,0.00439,2017,Yuka Akiyama,Synthesizing the Practice of SCMC-based Telecollaboration: A Scoping Review,10.1558/cj.33156
+W2798991536,0,3,0.00405,2018,Chi-Jen Lin,A Learning Analytics Approach to Investigating Factors Affecting EFL Students' Oral Performance in a Flipped Classroom.,
+W2799443617,7,3,0.00875,2018,Maria Iosifina Avgousti,Intercultural communicative competence and online exchanges: a systematic review,10.1080/09588221.2018.1455713
+W2804903106,4,3,0.00039,1986,Kevin R. Gregg,The Input Hypothesis: Issues and Implications,10.2307/3586393
+W2809148742,5,3,0.00196,2018,Gwo‐Jen Hwang,Trends in the research design and application of mobile language learning: a review of 2007–2016 publications in selected SSCI journals,10.1080/10494820.2018.1486861
+W2810443585,2,3,0.00437,2018,Hsiu‐Ting Hung,A scoping review of research on digital game-based language learning,10.1016/j.compedu.2018.07.001
+W2944399018,4,3,0.00001,2001,Carol A. Chapelle,Computer Applications in Second Language Acquisition,10.1017/cbo9781139524681
+W3021683231,4,3,0.00026,2009,Harris Cooper,Research Synthesis and Meta-Analysis,10.4135/9781483348858.n11
+W3093508117,6,3,0.00342,2020,Fan Su,"Technology-enhanced collaborative language learning: theoretical foundations, technologies, and implications",10.1080/09588221.2020.1831545
+W4240402692,4,3,0.00099,1989,Keith E. Muller,Statistical Power Analysis for the Behavioral Sciences,10.1080/00401706.1989.10488618
+W4242715983,0,3,0.00439,2003,Carol A. Chapelle,English Language Learning and Technology,10.1075/lllt.7
+W4285487314,5,3,0.00403,2021,Michael Byram,Teaching and Assessing Intercultural Communicative Competence,10.21832/9781800410251
+W4285594073,3,3,0.00497,2022,,Teaching English with Technology,10.56297/vaca6841
+W653288160,5,3,0.00597,2003,Rod Ellis,Task-based Language Learning and Teaching,10.65961/ajelt-2003-1-009
+W6692630564,2,3,0.00103,,,,
+W71908533,3,3,0.01015,2014,Kevin Werbach,(Re)Defining Gamification: A Process Approach,10.1007/978-3-319-07127-5_23
+W1120417297,0,2,0.00000,2003,Carol A. Chapelle,English Language Learning and Technology: Lectures on applied linguistics in the age of information and communication technology,10.1075/lllt.7
+W12070598,2,2,0.00000,2017,,Proceedings of the 16th World Conference on Mobile and Contextual Learning,10.1145/3136907
+W1482287610,5,2,0.00001,2000,Richard Kern,Literacy and Language Teaching,
+W1482670903,1,2,0.00002,2009,Su-Yi Huang,A Mediation Effect of Computer-mediated Communication on EFL Writing,
+W1501311993,5,2,0.00000,2014,Richard Kern,Technology asPharmakon: The Promise and Perils of the Internet for Foreign Language Education,10.1111/j.1540-4781.2014.12065.x
+W1504333246,4,2,0.00005,1998,Harris Cooper,Synthesizing Research: A Guide for Literature Reviews,
+W1508041051,0,2,0.00000,2006,James P. Lantolf,Sociocultural Theory and the Genesis of Second Language Development,
+W1513567960,0,2,0.00000,2012,Michael Thomas,Contemporary Computer-Assisted Language Learning,
+W1514929984,4,2,0.00006,2007,N. Ann Chenoweth,Student Learning in Hybrid French and Spanish Courses,10.1558/cj.v24i1.115-146
+W1535460495,5,2,0.00000,2020,Michael Byram,Teaching and Assessing Intercultural Communicative Competence,10.21832/byram0244
+W1539265701,4,2,0.00000,2001,John W. Creswell,"Educational Research: Planning, Conducting, and Evaluating Quantitative and Qualitative Research",
+W1544249838,2,2,0.00000,2009,Tony Fisher,Mobile learning of vocabulary from reading novels: a comparison of three modes,
+W1568620010,5,2,0.00001,2007,John M. Norris,The Future of Research Synthesis in Applied Linguistics: Beyond Art or Science,10.1002/j.1545-7249.2007.tb00105.x
+W1570762457,1,2,0.00002,2008,Heng‐Tsung Danny Huang,Chatting to Write: Synchronous Computer-Mediated Communication in an EFL Writing Classroom,
+W1573354002,0,2,0.00000,2000,Mark Warschauer,Network-Based Language Teaching: Concepts and Practice,10.1017/cbo9781139524735
+W1580245211,5,2,0.00000,2012,"Jackson, Jane 1954-",The Routledge Handbook of Language and Intercultural Communication,10.4324/9780203805640
+W1590137713,4,2,0.00003,2005,Hannah R. Rothstein,Publication Bias in Meta‐Analysis,10.1002/0470870168
+W1659145884,5,2,0.00001,2014,Claire Kramsch,Language and Culture,10.1075/aila.27.02kra
+W175537430,4,2,0.00001,2008,Yuen-kuang Liao,Large-Scale Studies and Quantitative Methods,10.1007/978-0-387-73315-9_64
+W1756353881,6,2,0.00000,1995,Mark Warschauer,Comparing Face-To-Face and Electronic Discussion in the Second Language Classroom,10.1558/cj.v13i2-3.7-26
+W1771529540,7,2,0.00000,2013,Francesca Helm,A Dialogic Model for Telecollaboration,10.5565/rev/jtl3.522
+W1789954022,2,2,0.00000,2014,Sarah Pasfield‐Neofitou,Language Learning and Socialization Opportunities in Game Worlds: Trends in First and Second Language Research,10.1111/lnc3.12083
+W1866189828,2,2,0.00000,2012,Omid Tabatabaei,The Impact of Text-Messaging on Vocabulary Learning of Iranian EFL Learners,10.3968/j.ccc.1923670020120802.1689
+W1866352225,6,2,0.00000,2014,Haisen Zhang,"The effects of blog-mediated peer feedback on learners’ motivation, collaboration, and course satisfaction in a second language writing course",10.14742/ajet.860
+W1903161999,2,2,0.00000,2009,T.‐Y. Liu,A context‐aware ubiquitous learning environment for language listening and speaking,10.1111/j.1365-2729.2009.00329.x
+W1931326738,6,2,0.00000,2015,Mei-ching Ho,The effects of face-to-face and computer-mediated peer review on EFL writers’ comments and revisions,10.14742/ajet.495
+W1954858986,3,2,0.00000,2015,Pia Sundqvist,Out-of-school digital gameplay and in-school L2 English vocabulary outcomes,10.1016/j.system.2015.04.001
+W1968247695,5,2,0.00000,2015,Dorothy M. Chun,Language and culture learning in higher education via telecollaboration,10.1080/1554480x.2014.999775
+W1969507040,0,2,0.00000,2015,Jacqueline O'Flaherty,The use of flipped classrooms in higher education: A scoping review,10.1016/j.iheduc.2015.02.002
+W1970113015,1,2,0.00002,2004,Yong Zhao,The Non-Neutrality of Technology: A Theoretical Analysis and Empirical Study of Computer Mediated Communication Technologies,10.2190/5n93-bjqr-3h4q-7704
+W1976116614,2,2,0.00000,1991,Rachel Gader,Teaching and Learning Vocabulary,10.2307/3587090
+W1979301249,0,2,0.00000,2007,Robert A. Fischer,How do we Know what Students are Actually Doing? Monitoring Students' Behavior in CALL†,10.1080/09588220701746013
+W1981370308,1,2,0.00002,2003,Bryan Smith,The use of communication strategies in computer-mediated communication,10.1016/s0346-251x(02)00072-6
+W1985953330,0,2,0.00000,1991,Allan Paivio,Dual coding theory: Retrospect and current status.,10.1037/h0084295
+W1987000967,1,2,0.00000,2009,Marie‐Madeleine Kenning,Differences that make the difference: a study of functionalities in synchronous CMC,10.1017/s0958344009990164
+W1989356956,6,2,0.00000,1974,Perry A. Zirkel,A Method for Determining and Depicting Language Dominance,10.2307/3585655
+W1990886593,2,2,0.00000,2015,Alexandra Sasha Luccioni,Overspecified references: An experiment on lexical acquisition in a virtual environment,10.1016/j.chb.2015.02.036
+W1993900335,4,2,0.00000,1999,Takane Yamaguchi,"Computer-assisted language learning: Context and conceptualization. By Michael Levy. New York: Oxford University Press, 1997. Pp. xv, 298.",10.2307/417519
+W1996069451,1,2,0.00000,2003,Bryan Smith,Computer–Mediated Negotiated Interaction: An Expanded Model,10.1111/1540-4781.00177
+W1996079187,5,2,0.00001,2011,Melinda Dooly,Crossing the intercultural borders into 3rd space culture(s): implications for teacher education in the twenty-first century,10.1080/14708477.2011.599390
+W1999649023,4,2,0.00000,1988,Stanley Wasserman,Statistical Methods for Meta-Analysis,10.2307/1164953
+W2001718658,6,2,0.00000,1996,Nancy Sullivan,A comparative study of two ESL writing environments: A computer-assisted classroom and a traditional oral classroom,10.1016/s0346-251x(96)00044-9
+W2002242178,1,2,0.00002,2009,Christopher J. Jenks,When is it appropriate to talk? Managing overlapping talk in multi-participant voice-based chat rooms,10.1080/09588220802613781
+W2003118722,3,2,0.00000,2012,Wu‐Yuin Hwang,Improving English as a foreign language writing in elementary schools using mobile devices in familiar situational contexts,10.1080/09588221.2012.733711
+W2006585276,5,2,0.00000,2013,David Gough,An Introduction to Systematic Reviews,10.21019/ale.2000.252
+W2009270707,6,2,0.00000,2014,Tsuiping Chen,Technology-supported peer feedback in ESL/EFL writing classes: a research synthesis,10.1080/09588221.2014.960942
+W2009820824,1,2,0.00002,2003,Bryan Smith,Features of CMC technologies and their impact on language learners’ online interaction,10.1016/s0747-5632(03)00011-6
+W2010370571,7,2,0.00000,2010,Carolin Fuchs,Cross-Institutional Blended Learning in Teacher Education,10.4018/jmbl.2010040103
+W2011687717,5,2,0.00000,1996,Mark Warschauer,Brave New Schools: Challenging Cultural Illiteracy through Global Learning Networks,10.2307/3588153
+W2013143396,2,2,0.00000,2015,Qun Wu,Designing a smartphone app to teach English (L2) vocabulary,10.1016/j.compedu.2015.02.013
+W2014717655,1,2,0.00002,2010,Masanori Yamada,Awareness and Performance through Self- and Partner's Image in Videoconferencing,10.11139/cj.27.1.1-25
+W2016564986,6,2,0.00000,2011,Lara Ducate,Wading Through the World of Wikis: An Analysis of Three Wiki Projects,10.1111/j.1944-9720.2011.01144.x
+W2017929503,6,2,0.00001,2005,Philip Barker,Knowledge management for e‐learning,10.1080/14703290500062425
+W2019970556,0,2,0.00000,2006,Andrea Chambers,Making CALL work: Towards normalisation,10.1016/j.system.2006.08.001
+W2022001467,4,2,0.00000,2014,Jack Burston,A Survey of MALL Curriculum Integration: What the Published Research Doesn’t Tell,10.11139/cj.31.3.303-322
+W2023718959,3,2,0.00000,2011,Sebastian Deterding,From game design elements to gamefulness,10.1145/2181037.2181040
+W2029738928,5,2,0.00000,2008,Kristi Jáuregi,Virtual interaction through video-web communication: A step towards enriching and internationalizing language learning programs,10.1017/s0958344008000529
+W2036383665,5,2,0.00000,2009,Mike Levy,Technologies in Use for Second Language Learning,10.1111/j.1540-4781.2009.00972.x
+W2036986192,6,2,0.00000,2010,Maria Kuteeva,Wikis and academic writing: Changing the writer–reader relationship,10.1016/j.esp.2010.04.007
+W2037621702,3,2,0.00000,2014,Michael Hanus,"Assessing the effects of gamification in the classroom: A longitudinal study on intrinsic motivation, social comparison, satisfaction, effort, and academic performance",10.1016/j.compedu.2014.08.019
+W2039238778,6,2,0.00000,1997,Judy Winn-Bell Olsen,"Interaction in the Language Curriculum: Awareness, Autonomy and Authenticity",10.2307/3588055
+W2041257713,4,2,0.00001,1985,Stephen Krashen,The Input Hypothesis: Issues and Implications,
+W2042042331,4,2,0.00000,2004,Melissa A. Bowles,L2 Glossing: To CALL or Not to CALL,10.2307/20063060
+W2044436633,6,2,0.00001,2014,Yu-Chun Wang,Using wikis to facilitate interaction and collaboration among EFL learners: A social constructivist approach to language teaching,10.1016/j.system.2014.01.007
+W2045279986,1,2,0.00002,2010,Yu‐Chih Sun,Extensive writing in foreign‐language classrooms: a blogging approach,10.1080/14703297.2010.498184
+W2046039483,5,2,0.00000,2014,Lina Lee,A study of learners’ perceptions of online intercultural exchange through Web 2.0 technologies,10.1017/s0958344014000111
+W2047036878,6,2,0.00000,2005,Hui‐Tzu Min,Training students to become successful peer reviewers,10.1016/j.system.2004.11.003
+W2049957644,3,2,0.00000,2014,Mahfuzah Rafek,Gender and Language: Communication Apprehension in Second Language Learning,10.1016/j.sbspro.2014.01.1401
+W2050637714,2,2,0.00000,2010,Hiroaki Ogata,Computer supported ubiquitous learning environment for vocabulary learning,10.1504/ijlt.2010.031613
+W2051663551,4,2,0.00003,2007,Wolfgang Viechtbauer,"H.R. Rothstein, A.J. Sutton, & M. Borenstein (Eds.) (2005). Publication bias in meta-analysis: Prevention, assessment and adjustments. NewYork: Wiley, xvii+356 p. US$100.00. ISBN: 0-470-87014-1.",10.1007/s11336-006-1450-y
+W2054615029,6,2,0.00000,2013,Mimi Li,Individual novices and collective experts: Collective scaffolding in wiki-based small group writing,10.1016/j.system.2013.07.021
+W2055192776,2,2,0.00000,2011,Khalil Motallebzadeh,The Effect of Short Message Service on the Retention of Collocations among Iranian Lower Intermediate EFL Learners,10.4304/tpls.1.11.1514-1520
+W2063765880,0,2,0.00000,2001,Jan H. Hulstijn,Some Empirical Evidence for the Involvement Load Hypothesis in Vocabulary Acquisition,10.1111/0023-8333.00164
+W2064008574,6,2,0.00000,2014,Sandra Schamroth Abrams,Gamified Vocabulary,10.1002/jaal.315
+W2065846163,4,2,0.00000,2003,Gustavo Zurita,Computer supported collaborative learning using wirelessly interconnected handheld computers,10.1016/j.compedu.2003.08.005
+W2066092182,6,2,0.00000,1998,Olga S. Villamil,Assessing the Impact of Peer Revision on L2 Writing,10.1093/applin/19.4.491
+W2071421453,4,2,0.00000,2012,Shenggao Wang,Web 2.0 and Second Language Learning,10.11139/cj.29.3.412-430
+W2076730323,6,2,0.00000,2000,Keiko Kitade,L2 Learners' Discourse and SLA Theories in CMC: Collaborative Interaction in Internet Chat,10.1076/0958-8221(200004)13:2;1-d;ft143
+W2078102387,5,2,0.00000,2014,Gwo-Jen Hwang,"Applications, impacts and trends of mobile technology-enhanced learning: a review of 2008-2012 publications in selected SSCI journals",10.1504/ijmlo.2014.062346
+W2080795690,5,2,0.00001,2009,Lina Lee,Promoting intercultural exchanges with blogs and podcasting: a study of Spanish–American telecollaboration,10.1080/09588220903345184
+W2080834539,2,2,0.00000,2007,Glenn Stockwell,Vocabulary on the move: Investigating an intelligent mobile phone-based vocabulary tutor,10.1080/09588220701745817
+W2082551642,3,2,0.00000,2010,Tsung-Yu Liu,Using ubiquitous games in an English listening and speaking course: Impact on learning outcomes and motivation,10.1016/j.compedu.2010.02.023
+W2084693147,2,2,0.00000,2012,Minoo Alemi,Successful Learning of Academic Word List via MALL: Mobile Assisted Language Learning,10.5539/ies.v5n6p99
+W2090245467,7,2,0.00000,2011,Wen-Chun Chen,Professional growth during cyber collaboration between pre-service and in-service teachers,10.1016/j.tate.2011.09.010
+W2094951105,1,2,0.00002,2000,Manuela Gonzälez‐Bueno,"Electronic Mail in Foreign Language Writing: A Study of Grammatical and Lexical Accuracy, and Quantity of Language",10.1111/j.1944-9720.2000.tb00911.x
+W2096036274,2,2,0.00000,1998,John Sweller,Cognitive Architecture and Instructional Design,10.1023/a:1022193728205
+W2099525762,5,2,0.00000,2012,Carolin Fuchs,Promoting learner autonomy through multiliteracy skills development in cross-institutional exchanges,10.64152/10125/44301
+W2100147585,4,2,0.00000,2010,Shannon Sauro,Investigating L2 Performance in Text Chat,10.1093/applin/amq007
+W2101242725,6,2,0.00000,2014,Wen-Chi Vivian Wu,EFL writing revision with blind expert and peer review using a CMC open forum,10.1080/09588221.2014.937442
+W2103600635,6,2,0.00000,2014,Norizan Abdul Razak,Collaborative writing revision process among learners of English as a foreign language (EFL) in an online community of practice (CoP),10.14742/ajet.786
+W2104339904,5,2,0.00000,2003,Julie A. Belz,Teachers as Intercultural Learners: Negotiating German–American Telecollaboration along the Institutional Fault Line,10.1111/1540-4781.00179
+W2107059627,1,2,0.00000,2010,Mei-Ya Liang,Using synchronous online peer response groups in EFL writing: Revision-related discourse,10.64152/10125/44202
+W2109070640,4,2,0.00004,2011,Rana Tamim,What Forty Years of Research Says About the Impact of Technology on Learning,10.3102/0034654310393361
+W2111887557,6,2,0.00000,2014,Carola Strobl,Affordances of Web 2.0 Technologies for Collaborative Advanced Writing in a Foreign Language,10.11139/cj.31.1.1-18
+W2112634947,4,2,0.00000,2011,Luiz Amaral,On using intelligent computer-assisted language learning in real-life foreign language teaching and learning,10.1017/s0958344010000261
+W2114700437,2,2,0.00000,2008,Chih‐Ming Chen,Personalized Intelligent Mobile Learning System for Supporting Effective English Learning,
+W2115549175,5,2,0.00001,2006,Meei‐Ling Liaw,E-learning and the development of intercultural competence,10.64152/10125/44074
+W2116096009,1,2,0.00002,2009,Allen Thurston,International on-line reciprocal peer tutoring to promote modern language development in primary schools,10.1016/j.compedu.2009.03.005
+W2117371492,6,2,0.00000,2010,Mark Warschauer,INVITED COMMENTARY: NEW TOOLS FOR TEACHING WRITING,
+W2120055628,4,2,0.00000,2009,Mats Deutschmann,Designing oral participation in Second Life – a comparative study of two language proficiency courses,10.1017/s0958344009000196
+W2121382413,2,2,0.00000,2008,Norbert Schmitt,Review article: Instructed second language vocabulary learning,10.1177/1362168808089921
+W2121403700,4,2,0.00000,2000,Susana M. Sotillo,Discourse Functions and Syntactic Complexity in Synchronous and Asynchronous Communication,
+W2124015496,5,2,0.00000,2001,Gilberte Furstenberg,Giving a virtual voice to the silent language of culture: The Cultura project,10.64152/10125/25113
+W2124812340,4,2,0.00000,2014,Luke Plonsky,How Big Is “Big”? Interpreting Effect Sizes in L2 Research,10.1111/lang.12079
+W2126930838,4,2,0.00000,2002,Julian P. T. Higgins,Quantifying heterogeneity in a meta‐analysis,10.1002/sim.1186
+W2127441158,6,2,0.00001,2009,Vida Zorko,Factors affecting the way students collaborate in a wiki for English language learning,10.14742/ajet.1113
+W2128389915,6,2,0.00000,1999,Alan Hirvela,Collaborative Writing Instruction and Communities of Readers and Writers,10.1002/j.1949-3533.1999.tb00169.x
+W2129178777,1,2,0.00000,2004,Robert L. Bangert‐Drowns,The Effects of School-Based Writing-to-Learn Interventions on Academic Achievement: A Meta-Analysis,10.3102/00346543074001029
+W2129280317,7,2,0.00000,2013,Melinda Dooly,Filling in the gaps: Linking theory and practice through telecollaboration in teacher education,10.1017/s0958344012000237
+W2130713119,7,2,0.00000,2005,Nike Arnold,Using Computer-mediated Communication to Establish Social and Supportive Environments in Teacher Education,10.1558/cj.v22i3.537-566
+W2130912322,5,2,0.00001,2002,Julie A. Belz,Social dimensions of telecollaborative foreign language study,10.64152/10125/25143
+W2131867877,4,2,0.00000,2007,Tun-Whei Isabel Chuo,"The Effects of the WebQuest Writing Instruction Program on EFL Learners' Writing Performance, Writing Apprehension, and Perception",
+W2136139529,2,2,0.00000,2010,Glenn Stockwell,Using mobile phones for vocabulary activities: Examining the effect of platform,10.64152/10125/44216
+W2136918300,3,2,0.00000,2012,Mutsumi Kondo,Mobile Assisted Language Learning in university EFL courses in Japan: developing attitudes and skills for self-regulated learning,10.1017/s0958344012000055
+W2138322613,1,2,0.00002,2012,Íñigo Yanguas,Task-based oral computer-mediated communication and L2 vocabulary acquisition,10.11139/cj.29.3.507-531
+W2138672198,2,2,0.00000,2011,Khalil Motallebzadeh,SMS: Tool for L2 Vocabulary Retention and Reading Comprehension Ability,10.4304/jltr.2.5.1111-1115
+W2140505719,2,2,0.00000,2009,Firouz B. Anaraki,A Flash-Based Mobile Learning System for Learning English as Second Language,10.1109/iccet.2009.183
+W2142320062,0,2,0.00000,2013,Ching Sing Chai,A review of technological pedagogical content knowledge,
+W2142743633,1,2,0.00005,2005,Robert F. Sander,"Redesigning Introductory Spanish: Increased Enrollment, Online Management, Cost Reduction, and Effects on Student Learning",10.1111/j.1944-9720.2005.tb02519.x
+W2143370312,0,2,0.00000,2004,Alison Mackey,TASK-BASED LANGUAGE LEARNING AND TEACHING,10.1017/s0272263104293056
+W2147020439,5,2,0.00001,2007,Mirjam Hauck,Critical success factors in a TRIDEM exchange,10.1017/s0958344007000729
+W2149997108,1,2,0.00002,2005,Scott Payne,"Synchronous CMC, Working Memory, and L2 Oral Proficiency Development",10.64152/10125/44031
+W2151067139,2,2,0.00000,2011,Haisen Zhang,Reexamining the Effectiveness of Vocabulary Learning via Mobile Phones,
+W2152113185,4,2,0.00000,2009,Agnes Kukulska‐Hulme,Will mobile learning change language learning?,10.1017/s0958344009000202
+W2153184044,5,2,0.00000,2011,Melinda Dooly,DIVERGENT PERCEPTIONS OF TELECOLLABORATIVE LANGUAGE LEARNING TASKS: TASK-AS-WORKPLAN VS. TASK-AS-PROCESS,
+W2157733783,1,2,0.00002,2009,Juyoung Lee,The effect of computer-mediated communication (CMC) interaction on L2 vocabulary acquisition: A comparison study of CMC interaction and face-to-face interaction,10.31274/etd-180810-129
+W2159932002,4,2,0.00000,2005,Rod Ellis,Principles of instructed language learning,10.1016/j.system.2004.12.006
+W2160426573,4,2,0.00021,2010,Lina Lee,Fostering reflective writing and interactive exchange through blogging in an advanced language course,10.1017/s095834401000008x
+W2161257654,2,2,0.00000,2010,Emrah Baki Başoğlu,A Comparison of Undergraduate Students' English Vocabulary Learning: Using Mobile Phones and Flash Cards.,
+W2164089126,1,2,0.00002,2009,Shannon Sauro,Computer-mediated corrective feedback and the development of L2 grammar,10.64152/10125/44170
+W2164217906,6,2,0.00000,1998,Merrill Swain,Interaction and Second Language Learning: Two Adolescent French Immersion Students Working Together,10.1111/j.1540-4781.1998.tb01209.x
+W2164599981,4,2,0.00001,1989,John Seely Brown,Situated Cognition and the Culture of Learning,10.3102/0013189x018001032
+W2165974077,5,2,0.00000,2007,Robert O’Dowd,Evaluating the outcomes of online intercultural exchange,10.1093/elt/ccm007
+W2166140505,6,2,0.00000,2010,Lina Lee,Exploring Wiki-Mediated Collaborative Writing,10.11139/cj.27.2.260-276
+W2167752085,4,2,0.00000,2006,Mark Peterson,Learner interaction management in an avatar and chat-based virtual world,10.1080/09588220600804087
+W2171052005,4,2,0.00000,2011,Luke Plonsky,"Quantitative Research Methods, Study Quality, and Outcomes: The Case of Interaction Research",10.1111/j.1467-9922.2011.00640.x
+W2171340569,0,2,0.00000,2014,Ana Frankenberg‐Garcia,The use of corpus examples for language comprehension and production,10.1017/s0958344014000093
+W2172961134,2,2,0.00000,2009,Tzung-Shi Chen,CONTEXT-AWARE WRITING IN UBIQUITOUS LEARNING ENVIRONMENTS,10.1142/s1793206809000611
+W2181111808,7,2,0.00000,2015,Margarita Vinagre,Training teachers for virtual collaboration: A case study,10.1111/bjet.12363
+W2182029558,0,2,0.00000,2004,Jozef Colpaert,"Design of Online Interactive Language Courseware: Conceptualization, Specification and Prototyping. Research into the impact of linguistic-didactic functionality on software architecture.",
+W2182341452,5,2,0.00000,2006,Nathaniel Carney,Telecollaboration for intercultural learning: An overview of projects involving Japan,10.29140/jaltcall.v2n1.21
+W2185836506,0,2,0.00000,2009,Tom S. Bellomo,The Electronic Journal for English as a Second Language,
+W2186549576,6,2,0.00001,2014,David Hattem,Microblogging Activities: Language Play and Tool Transformation,10.64152/10125/44374
+W2189170471,1,2,0.00002,2009,Song Wang,HOW EFL UNIVERSITY STUDENTS USE ELECTRONIC PEER RESPONSE INTO REVISIONS,
+W2214266691,3,2,0.00000,2015,Zahra Akbari,Current Challenges in Teaching/Learning English for EFL Learners: The Case of Junior High School and High School,10.1016/j.sbspro.2015.07.524
+W2265542669,7,2,0.00000,2016,Shannon Tanghe,“Build[ing] something which alone we could not have done”: International collaborative teaching and learning in language teacher education,10.1016/j.system.2016.01.002
+W2268881165,1,2,0.00002,2010,鄭淑寧,The transferability from Synchronous Computer-Mediated Communication to Oral Discussion,10.6843/nthu.2010.00656
+W2273380467,6,2,0.00000,2002,Jun Liu,Peer Response in Second Language Writing Classrooms,10.3998/mpub.8952
+W2275578614,6,2,0.00000,2016,Mimi Li,"One wiki, two groups: Dynamic interactions across ESL collaborative writing tasks",10.1016/j.jslw.2016.01.002
+W2276930176,5,2,0.00000,2005,Andrew Burn,"English Teaching, Practice and Critique",
+W2277751302,0,2,0.00000,2014,Robert Godwin‐Jones,Global reach and local practice: The promise of MOOCs,10.64152/10125/44377
+W2277962081,0,2,0.00000,2016,Yungwei Hao,Middle school students' flipped learning readiness in foreign language classrooms: Exploring its relationship with personal characteristics and individual circumstances,10.1016/j.chb.2016.01.031
+W2278843889,1,2,0.00002,2006,彭琪媛,Implementing Online Journal Practice into EFL Writing Class,10.30110/cjhss.200612.0001
+W228428956,0,2,0.00000,2012,Aaron Sams,Flip Your Classroom: Reach Every Student in Every Class Every Day,
+W2288992698,1,2,0.00002,2007,Min‐Hsun Chiang,A Novel Idea: English as Foreign Language Reading via Virtual Literature Circles,10.6330/etl.2007.31.4.01
+W2290539470,2,2,0.00000,2011,Robert Godwin‐Jones,EMERGING TECHNOLOGIES MOBILE APPS FOR LANGUAGE LEARNING,
+W2297852383,3,2,0.00000,2016,Nadire Çavuş,Learning English using children's stories in mobile devices,10.1111/bjet.12427
+W2317465884,6,2,0.00000,2015,Bin Zou,Collaborative tasks in Wiki-based environment in EFL learning,10.1080/09588221.2015.1121878
+W2322363727,2,2,0.00000,2016,Mohammed Ali Mohsen,The Use of Computer-Based Simulation to Aid Comprehension and Incidental Vocabulary Learning,10.1177/0735633116639954
+W2342404954,3,2,0.00000,2015,Pilar Munday,THE CASE FOR USING DUOLINGO AS PART OF THE LANGUAGE CLASSROOM EXPERIENCE,10.5944/ried.19.1.14581
+W2388345161,7,2,0.00000,2015,Anna Turula,Telecollaboration insights: learning from exchanges that fail,10.4995/eurocall.2015.4666
+W2394994825,5,2,0.00000,2012,Randall Sadler,Virtual Worlds for Language Learning: From Theory to Practice,10.3726/978-3-0351-0406-6
+W2404109550,0,2,0.00000,2016,Zamzami Zainuddin,Flipped Classroom Research and Trends from Different Fields of Study,10.19173/irrodl.v17i3.2274
+W2486242343,0,2,0.00000,2006,John M. Norris,1. The value and practice of research synthesis for language learning and teaching,10.1075/lllt.13.04nor
+W2489634198,2,2,0.00000,2016,Gwo‐Jen Hwang,Single loop or double loop learning: English vocabulary learning performance and behavior of students in situated computer games with different guiding strategies,10.1016/j.compedu.2016.07.005
+W2497304427,0,2,0.00000,2014,Covadonga Rodrigo,7 Accessibility in Language MOOCs,10.2478/9783110420067.7
+W2500487580,0,2,0.00000,2014,Maggie Sokolik,2 What Constitutes an Effective Language MOOC?,10.2478/9783110420067.2
+W2502511544,5,2,0.00000,2015,Robert O’Dowd,Intercultural Communicative Competence Through Telecollaboration,10.4324/9780203805640.ch21
+W2503814965,5,2,0.00001,2012,Melinda Dooly,Researching Online Foreign Language Interaction and Exchange,10.3726/978-3-0351-0414-1
+W2504208812,4,2,0.00000,2016,Alberto Andújar,Benefits of mobile instant messaging to develop ESL writing,10.1016/j.system.2016.07.004
+W2506336895,6,2,0.00000,2016,Mohammed Ali Mohsen,Effects of help options in a multimedia listening environment on L2 vocabulary acquisition,10.1080/09588221.2016.1210645
+W2529699461,6,2,0.00000,2017,Mimi Li,Explaining dynamic interactions in wiki-based collaborative writing,10.64152/10125/44613
+W2541076631,4,2,0.00005,2006,Casey Keck,3. Investigating the empirical link between task-based interaction and acquisition,10.1075/lllt.13.08kec
+W2549653231,0,2,0.00000,2016,Kara Moranski,‘Flipping’ Lessons in a Multi‐Section Spanish Course: Implications for Assigning Explicit Grammar Instruction Outside of the Classroom,10.1111/modl.12366
+W2550378228,7,2,0.00000,2016,Shannon Sauro,Student perspectives on intercultural learning from an online teacher education partnership,10.14705/rpnet.2016.telecollab2016.493
+W2550419651,7,2,0.00000,2016,Sabela Melchor-Couto,Teacher competences for telecollaboration: the role of coaching,10.14705/rpnet.2016.telecollab2016.506
+W2555881970,7,2,0.00000,2016,Andreas Müller–Hartmann,A task is a task is a task is a task… or is it? Researching telecollaborative teacher competence development – the need for more qualitative research,10.14705/rpnet.2016.telecollab2016.488
+W2558239892,2,2,0.00000,2016,Chen Meng-hua,The effectiveness of digital game‐based vocabulary learning: A framework‐based view of meta‐analysis,10.1111/bjet.12526
+W2561591650,7,2,0.00000,2016,Anna Turula,Teaching presence in telecollaboration. Keeping an open mind,10.1016/j.system.2016.12.001
+W2563448360,6,2,0.00000,2016,Zsuzsanna Ittzés Abrams,Exploring collaboratively written L2 texts among first-year learners of German in Google Docs,10.1080/09588221.2016.1270968
+W2563805709,7,2,0.00000,2016,Margarita Vinagre,Developing teachers' telecollaborative competences in online experiential learning,10.1016/j.system.2016.12.002
+W2566381134,0,2,0.00000,2016,Jun Chen Hsieh,Technological acceptance of LINE in flipped EFL oral training,10.1016/j.chb.2016.12.066
+W2570939448,7,2,0.00000,2017,Malgorzata Kurek,Task design for telecollaborative exchanges: In search of new criteria,10.1016/j.system.2016.12.004
+W2572659582,6,2,0.00000,2017,Sima Khezrlou,Effects of computer-assisted glosses on EFL learners' vocabulary acquisition and reading comprehension in three learning conditions,10.1016/j.system.2017.01.009
+W2576297379,1,2,0.00002,1996,Joseph B. Walther,Computer-Mediated Communication,10.1177/009365096023001001
+W2584865274,6,2,0.00000,2017,Mimi Li,Good or bad collaborative wiki writing: Exploring links between group interactions and writing products,10.1016/j.jslw.2017.01.003
+W2585102659,5,2,0.00001,2010,Steven L. Thorne,The ‘Intercultural Turn’ and Language Learning in the Crucible of New Media.,
+W2590101093,0,2,0.00000,2017,Hsiu‐Ting Hung,Design-Based Research: Redesign of an English Language Course Using a Flipped Classroom Approach,10.1002/tesq.328
+W2597661489,0,2,0.00000,2017,Müge Adnan,Perceptions of senior-year ELT students for flipped classroom: a materials development course,10.1080/09588221.2017.1301958
+W2607696757,0,2,0.00000,2017,Zamzami Zainuddin,First-Year College Students’ Experiences in the EFL Flipped Classroom: A Case Study in Indonesia,10.12973/iji.2017.1019a
+W2608605869,7,2,0.00000,2017,Carolin Fuchs,The multiple roles of the task design mediator in telecollaboration,10.1017/s0958344017000088
+W2612159117,3,2,0.00000,2017,Judith Bustillo,Benefits of using a mobile application in learning a foreign language,10.18046/syt.v15i40.2391
+W2613312977,0,2,0.00000,2017,Given Lee,Flipped Learning in the English as a Foreign Language Classroom: Outcomes and Perceptions,10.1002/tesq.372
+W2613653636,0,2,0.00000,2017,Jeong‐eun Kim,Exploring Flipped Classroom Effects on Second Language Learners’ Cognitive Processing,10.1111/flan.12260
+W2614492175,6,2,0.00000,2017,Hyeyoon Cho,Synchronous web-based collaborative writing: Factors mediating interaction among second-language writers,10.1016/j.jslw.2017.05.013
+W2625858297,2,2,0.00000,2012,Behrooz Azabdaftari,Comparing vocabulary learning of EFL learners by using two different strategies: mobile learning vs. flashcards,10.4995/eurocall.2012.11377
+W2741834509,6,2,0.00000,2017,Frank Boers,On the benefits of multimodal annotations for vocabulary uptake from reading,10.1080/09588221.2017.1356335
+W2763608776,0,2,0.00000,2017,Elena Martín-Monje,Understanding online interaction in language MOOCs through learning analytics,10.1080/09588221.2017.1378237
+W2766400137,6,2,0.00000,2017,Melike Özüdoğru,The Effect of Situated Learning on Students' Vocational English Learning,10.13189/ujer.2017.051120
+W2767853595,0,2,0.00000,2017,Wen‐Jye Shyr,Designing a technology‐enhanced flipped learning system to facilitate students' self‐regulation and performance,10.1111/jcal.12213
+W2769936964,7,2,0.00000,2017,Emrullah Yasin Çiftçi,The role of telecollaboration in language and intercultural learning: A synthesis of studies published between 2010 and 2015,10.1017/s0958344017000313
+W2783416461,3,2,0.00000,2018,Qing-Ke Fu,Trends in mobile technology-supported collaborative learning: A systematic review of journal publications from 2007 to 2016,10.1016/j.compedu.2018.01.004
+W2784084551,3,2,0.00000,2018,Cesar A. Guaqueta,The Use of Language Learning Apps as a Didactic Tool for EFL Vocabulary Building,10.5539/elt.v11n2p61
+W2789827859,4,2,0.00000,2018,Gloria Shu Mei Chwo,Meta-analysis of MALL research and design,10.1016/j.system.2018.02.009
+W2793364518,7,2,0.00000,2018,Ahmed Al Khateeb,Assessing English Teachers as a Foreign Language (EFL) Telecollaborative Competence: A Case Study from Saudi Arabia,10.5539/elt.v11n4p52
+W2794524738,0,2,0.00000,2015,Peter Saunders,"Language MOOCS: Providing Learning, Transcending Boundaries",10.1016/j.system.2015.06.005
+W2799510364,1,2,0.00002,2004,呂冠瑩,Effects of E-mail Exchanges on EFL Senior High School Students' English Writing,
+W2801240769,0,2,0.00000,2018,Hui‐Chen Lin,Research trends of flipped classroom studies for medical courses: a review of journal publications from 2008 to 2017 based on the technology-enhanced learning model,10.1080/10494820.2018.1467462
+W2801308473,6,2,0.00001,2018,Mimi Li,Computer-mediated collaborative writing in L2 contexts: an analysis of empirical research,10.1080/09588221.2018.1465981
+W2802037928,0,2,0.00000,2018,Airton Zancanaro,Massive Open Online Courses (MOOC) for Teaching Portuguese for Foreigners: A Case Study,10.17718/tojde.415602
+W2802824263,7,2,0.00000,2018,Kyungmee Lee,Implementing computer‐mediated intercultural communication in English education: A critical reflection on its pedagogical challenges,10.1111/jcal.12275
+W2803016192,7,2,0.00000,2018,Geoff Lawrence,Examining International Telecollaboration in Language Teacher Education,10.4018/978-1-5225-5463-9.ch018
+W2806020581,0,2,0.00000,2018,Yuping Wang,Mastery-based language learning outside class: Learning support in flipped classrooms,10.64152/10125/44641
+W2807212985,5,2,0.00000,2018,Zohre Mohamadi,Comparative effect of online summative and formative assessment on EFL student writing ability,10.1016/j.stueduc.2018.02.003
+W2809430992,2,2,0.00000,2018,Yu‐Ling Tsai,Digital game-based second-language vocabulary learning and conditions of research designs: A meta-analysis study,10.1016/j.compedu.2018.06.020
+W2809909498,0,2,0.00000,2018,Guozheng Fang,Japanese Informatization Teaching Model Based on MOOC,10.3991/ijet.v13i07.8800
+W2886967369,6,2,0.00000,2018,Paul Warren,THE EFFECT OF GLOSS TYPE ON LEARNERS’ INTAKE OF NEW WORDS DURING READING,10.1017/s0272263118000177
+W2891927686,2,2,0.00000,2018,Zhonggen Yu,Differences in serious game-aided and traditional English vocabulary acquisition,10.1016/j.compedu.2018.07.014
+W2895753319,0,2,0.00000,2018,Hasmaini Hashim,The Designing of Adaptive Self-Assessment Activities in Second Language Learning using Massive Open Online Courses (MOOCs),10.14569/ijacsa.2018.090937
+W2896791350,0,2,0.00000,2018,Hаnnа M. Shalatska,THE EFFICIENCY OF MOOCS IMPLEMENTATION IN TEACHING ENGLISH FOR PROFESSIONAL PURPOSES,10.33407/itlt.v66i4.2106
+W2900722253,6,2,0.00001,2018,Di Zou,Future trends and research issues of technology-enhanced language learning: A technological perspective,10.34105/j.kmel.2018.10.026
+W2902651743,7,2,0.00000,2018,Lisseth S. Rojas- Barreto,The Intercultural Competence in Colombian University Teachers - Analysis of a Questionnaire,10.5539/elt.v12n1p30
+W2905714966,7,2,0.00000,2019,Erhan Aslan,Synthesizing Research on Learner Perceptions of CMC Use in EFL/ESL Writing,10.1558/cj.34818
+W2909585355,7,2,0.00000,2018,Stellan Sundh,International Exchange of Ideas in Student-Interactive Videoconferences – Sustainable Communication for Developing Intercultural Understanding with Student Teachers,10.2478/dcse-2018-0019
+W2912393687,7,2,0.00000,2019,Amy L. Damrow,Beyond the bubble: Preparing preservice teachers through dialogue across distance and difference,10.1016/j.tate.2019.02.003
+W2919285825,7,2,0.00000,2019,Babürhan Üzüm,Preservice Teachers’ Discursive Constructions of Cultural Practices in a Multicultural Telecollaboration,10.18251/ijme.v21i1.1777
+W2920964762,7,2,0.00000,2019,Alice Baroni,Executive summary – the key findings from the EVALUATE European policy experiment project on the impact of virtual exchange on initial teacher education,10.14705/rpnet.2019.30.9782490057344
+W2941212369,4,2,0.00005,2013,Luke Plonsky,STUDY QUALITY IN SLA,10.1017/s0272263113000399
+W2945996880,7,2,0.00000,2019,Soraya García Esteban,The effect of telecollaboration in the development of the Learning to Learn competence in CLIL teacher training,10.1080/10494820.2019.1614960
+W2951269876,6,2,0.00001,2019,Ming-Puu Chen,Effects of caption and gender on junior high students’ EFL learning from iMap-enhanced contextualized learning,10.1016/j.compedu.2019.103602
+W2954150416,5,2,0.00000,2019,Han Luo,Developing an effective Chinese-American telecollaborative learning program: an action research study,10.1080/09588221.2019.1633355
+W2954156712,4,2,0.00000,2019,Rustam Shadiev,"Review of research on mobile‐assisted language learning in familiar, authentic environments",10.1111/bjet.12839
+W2954586844,6,2,0.00001,2019,Zsuzsanna Ittzés Abrams,Collaborative writing and text quality in Google Docs,10.64152/10125/44681
+W2955166859,6,2,0.00000,2019,Pi-Hua Tsai,Beyond self-directed computer-assisted pronunciation learning: a qualitative investigation of a collaborative approach,10.1080/09588221.2019.1614069
+W2963175726,7,2,0.00000,2019,Melinda Dooly,"“If you don’t improve, what’s the point?” Investigating the impact of a “flipped” online exchange in teacher education",10.1017/s0958344019000107
+W2968619329,2,2,0.00000,2019,Howard Hao-Jan Chen,The impact of a serious game on vocabulary and content learning,10.1080/09588221.2019.1593197
+W2969611075,7,2,0.00000,2019,Suzi Marques Spatti Cavalari,The Teacher’s Role in Telecollaborative Language Learning: The Case of Institutional Integrated Teletandem,10.1590/1984-6398201913576
+W2980900124,7,2,0.00000,2019,Robert O’Dowd,The Role of Pedagogical Mentoring in Virtual Exchange,10.1002/tesq.543
+W2992504799,4,2,0.00000,2015,Laia Canals,Language learning and technology,
+W2998740056,6,2,0.00001,2020,Di Zou,Gamified flipped EFL classroom for primary education: student and teacher perceptions,10.1007/s40692-020-00153-w
+W3000676973,6,2,0.00001,2020,Ming-Puu Chen,"Effects of captions and English proficiency on learning effectiveness, motivation and attitude in augmented-reality-enhanced theme-based contextualized EFL learning",10.1080/09588221.2019.1704787
+W3004479160,4,2,0.00009,2014,Susan M. Gass,"Input, Interaction, and Output in Second Language Acquisition",10.4324/9780203628942-15
+W3015295773,6,2,0.00001,2020,Di Zou,Flipped learning with Wikipedia in higher education,10.1080/03075079.2020.1750195
+W3016804751,2,2,0.00000,2020,Christopher G. Thompson,Video-game based instruction for vocabulary acquisition with English language learners: A Bayesian meta-analysis,10.1016/j.edurev.2020.100332
+W3022219710,7,2,0.00000,2020,Sumei Wu,Promoting Peer-to-Peer Synchronous Online Discussions,10.4018/978-1-7998-3292-8.ch012
+W3103568968,6,2,0.00001,2020,Di Zou,"A systematic review of research on flipped language classrooms: theoretical foundations, learning activities, tools, research topics and findings",10.1080/09588221.2020.1839502
+W3134530958,4,2,0.00000,2010,Harris Cooper,Research synthesis and meta-analysis: A step-by-step approach (4th ed.).,
+W3198955159,2,2,0.00000,2011,Ali Derakhshan,The Impact of Text-Messaging on EFL Freshmen's Vocabulary Learning,10.4995/eurocall.2011.16271
+W329316776,5,2,0.00001,2000,Andreas Müller–Hartmann,The role of tasks in promoting intercultural learning in electronic learning networks,10.64152/10125/25103
+W4206605591,6,2,0.00000,2013,Neomy Storch,Collaborative Writing in L2 Classrooms,10.21832/9781847699954
+W4210999469,2,2,0.00000,2020,Norbert Schmitt,Vocabulary in Language Teaching,10.1017/9781108569057
+W4231062375,5,2,0.00001,,,,
+W4235114045,4,2,0.00000,1980,L. S. VYGOTSKY,Mind in Society,10.2307/j.ctvjf9vz4
+W4243004084,5,2,0.00001,2007,"O'Dowd, Robert 1972-",Online Intercultural Exchange,10.21832/9781847690104
+W4248574593,0,2,0.00051,2018,Jonathon Reinhardt,Gameful Second and Foreign Language Teaching and Learning,10.1007/978-3-030-04729-0
+W4251788726,4,2,0.00000,2007,Robert DeKeyser,Practice in a Second Language,10.1017/cbo9780511667275
+W4292003697,4,2,0.00000,2020,Arto Salomaa,Journal of Universal Computer Science,10.3217/jucs-000-00-0109
+W4385962463,7,2,0.00000,2007,Carolin Fuchs,Student Language Teachers as Intercultural Learners in CMC-Based Project Work,10.36923/jicc.v7i1.431
+W4388119635,4,2,0.00000,1997,Michael Levy,Computer-Assisted Language Learning,10.1093/oso/9780198236320.001.0001
+W48268975,3,2,0.00000,2012,Karl M. Kapp,The Gamification of Learning and Instruction: Game-based Methods and Strategies for Training and Education,
+W580906948,1,2,0.00002,2006,Robert Ariew,The impact of individual learner characteristics and synchronous computer-mediated communication on language production in learners of english,
+W591092951,5,2,0.00000,2010,Sarah Guth,"Telecollaboration 2.0 : language, literacies and intercultural learning in the 21st century",10.3726/978-3-0351-0013-6
+W635707828,2,2,0.00000,2013,James P. Lantolf,Sociocultural Theory and Second Language Learning,
+W6600868789,2,2,0.00000,,,,
+W6632346499,2,2,0.00000,,,,
+W6729541363,4,2,0.00003,,,,
+W7062233069,5,2,0.00000,,,,
+W74362121,0,2,0.00051,2013,Mark Peterson,Computer Games and Language Learning,10.1057/9781137005175
+W830880485,1,2,0.00002,2008,Rossana Camacho,Developing Writing Fluency Through Synchronous Computer-Mediated Communication,
+W96163030,2,2,0.00000,2012,Frederik Cornillie,ReCALL special issue: Digital games for language learning: challenges and opportunities,10.1017/s0958344012000134

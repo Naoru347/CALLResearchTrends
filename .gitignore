@@ -20,3 +20,6 @@ data/corpus_research_2012-2025.json
 
 # Normalized reference edge map — large + reproducible (references.py)
 data/references_2012-2025.json
+
+# Co-citation graph export for external tools — reproducible (scientometrics/run.py)
+data/cocitation.graphml

@@ -1,0 +1,9 @@
+cluster,size,silhouette,year_min,year_max,median_year,llr_label,top_references
+4,83,0.026,1980,2021,2009,meta-analysis; quantitative; statistical; synthesis meta-analysis,Ewa Golonka 2012 (14) | John M. Norris 2000 (10) | Yong Zhao 2004 (10)
+1,72,0.605,1976,2013,2007,synchronous; cmc; computer-mediated communication; synchronous cmc,Shannon Sauro 2011 (7) | Shaofeng Li 2010 (6) | María J. de la Fuente 2003 (6)
+6,71,0.135,1974,2020,2014,collaborative; writing; collaborative writing; peer,L. S. Vygotsky 1978 (6) | Di Zou 2019 (5) | Linda Bradley 2010 (4)
+5,64,0.244,1996,2021,2010,intercultural; telecollaboration; intercultural exchange; exchange,Jack Burston 2013 (11) | Steven L. Thorne 2009 (7) | Paige Ware 2014 (5)
+0,55,0.205,1991,2021,2016,flipped; flipped classroom; classroom; moocs,"Nasiru Muhammad 2021 (16) | Jun Chen Hsieh 2016 (4) | Farr, Fiona 1971- 2016 (4)"
+2,52,0.146,1990,2020,2011,vocabulary; vocabulary learning; mobile; learning,Jacobijn Sandberg 2014 (4) | Jim Ranalli 2008 (4) | Chih‐Ming Chen 2007 (4)
+7,40,0.814,2005,2020,2016,teacher; teachers; teacher education; telecollaboration,Robert O’Dowd 2009 (4) | Victoria Antoniadou 2011 (4) | Paige Ware 2005 (4)
+3,20,0.317,2010,2022,2015,gamification; mobile; experience; application,Rustam Shadiev 2017 (6) | Tae Youn Ahn 2015 (3) | Daniel A. Castañeda 2016 (3)
