@@ -35,13 +35,14 @@ import networkx as nx
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
-from scientometrics import clustering, cocitation, enrich, labeling, timeline
+from scientometrics import burst, clustering, cocitation, enrich, labeling, timeline
 
 DATA = os.path.join(os.path.dirname(__file__), os.pardir, "data")
 FIG_DIR = os.path.join(DATA, "figures")
 OUT_CLUSTERS = os.path.join(DATA, "cluster_summary.csv")
 OUT_NODES = os.path.join(DATA, "cocitation_nodes.csv")
 OUT_GRAPHML = os.path.join(DATA, "cocitation.graphml")
+OUT_BURSTS = os.path.join(DATA, "citation_bursts.csv")
 
 
 # --------------------------------------------------------------------------- #
@@ -152,6 +153,37 @@ def export_nodes(G, partition, meta, betweenness, path):
                         m.get("doi") or ""])
 
 
+def export_bursts(citing, node_ids, meta, partition, labels, path,
+                  min_citations=5):
+    """Kleinberg citation bursts for the network's references (Table 2).
+
+    Citing-document publication years come from the full corpus (covers every
+    citing key). Restricting to ``node_ids`` keeps the burst table aligned with
+    the references drawn on the map.
+    """
+    import json
+    corpus = json.load(open(cocitation.CORPUS_FULL, encoding="utf-8"))
+    years = {cocitation._record_key(r): r.get("year") for r in corpus}
+    citing_years = {k: years.get(k) for k in citing if years.get(k)}
+    bursts = burst.reference_bursts(citing_years, citing, node_ids=node_ids,
+                                    min_citations=min_citations)
+    with open(path, "w", newline="", encoding="utf-8") as fh:
+        w = csv.writer(fh)
+        w.writerow(["ref", "cluster", "cluster_label", "first_author", "year",
+                    "burst_begin", "burst_end", "strength", "total_citations",
+                    "title"])
+        for b in bursts:
+            n = b["ref"]
+            m = meta.get(n, {})
+            cid = partition.get(n)
+            w.writerow([n, cid,
+                        labeling.label_string(labels.get(cid, [])) if cid is not None else "",
+                        m.get("first_author") or "", m.get("year") or "",
+                        b["begin"], b["end"], b["strength"],
+                        b["total_citations"], m.get("title") or ""])
+    return bursts
+
+
 def export_graphml(G, partition, meta, betweenness, path):
     H = G.copy()
     for n in H.nodes():
@@ -230,9 +262,19 @@ def run(corpus: str = "reviews", min_citations: int = 2,
     export_cluster_summary(G, res, members, meta, labels, betweenness, OUT_CLUSTERS)
     export_nodes(G, res["partition"], meta, betweenness, OUT_NODES)
     export_graphml(G, res["partition"], meta, betweenness, OUT_GRAPHML)
+    bursts = export_bursts(citing, set(G.nodes()), meta, res["partition"],
+                           labels, OUT_BURSTS)
+
+    print(f"\n  citation bursts (Kleinberg): {len(bursts)} references burst; "
+          f"top by strength:")
+    for b in bursts[:6]:
+        m = meta.get(b["ref"], {})
+        print(f"    +{b['strength']:>5.1f}  {b['begin']}–{b['end']}  "
+              f"{m.get('first_author') or b['ref']} ({m.get('year')})")
 
     print(f"\n  wrote figures:\n    {map_path}\n    {tl_path}")
-    print(f"  wrote tables:\n    {OUT_CLUSTERS}\n    {OUT_NODES}\n    {OUT_GRAPHML}")
+    print(f"  wrote tables:\n    {OUT_CLUSTERS}\n    {OUT_NODES}"
+          f"\n    {OUT_BURSTS}\n    {OUT_GRAPHML}")
 
 
 # --------------------------------------------------------------------------- #
