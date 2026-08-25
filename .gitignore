@@ -1,0 +1,33 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Spike scratch output (superseded by the 1.5 DOI matcher)
+data/feasibility_openalex.json
+
+# Local API-response cache (coverage_report.py; re-fetched on demand)
+data/cache/
+
+# Merged corpus — large + fully reproducible (build_corpus.py / validate_toc.py)
+data/corpus_2012-2025.json
+data/corpus_research_2012-2025.json
+
+# Normalized reference edge map — large + reproducible (references.py)
+data/references_2012-2025.json
+
+# Co-citation graph export for external tools — reproducible (scientometrics/run.py)
+data/cocitation.graphml
+
+# Collaboration graph exports for external tools — reproducible (bibliometrics/collaboration.py)
+data/collab_authors.graphml
+data/collab_institutions.graphml
+data/collab_countries.graphml
+
+# Flattened authorship table — reproducible from the corpus (bibliometrics/affiliations.py)
+data/authorships.csv

@@ -1,0 +1,4 @@
+grain,nodes,edges,components,largest_cc,isolates,density,mean_degree
+authors,3021,3704,1032,411,474,0.00081,2.452
+institutions,1113,1530,307,669,228,0.00247,2.749
+countries,82,246,12,71,11,0.07407,6.000
