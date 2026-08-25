@@ -1,0 +1,29 @@
+dimension,group,n,mean_citations,median_citations,max_citations
+journal,Computer Assisted Language Learning,616,63.82,41.0,1016
+journal,ReCALL,233,57.18,36.0,460
+journal,Language Learning & Technology,455,35.60,14.0,341
+journal,CALICO Journal,388,20.17,5.0,311
+collaboration,international (>1 country),272,56.37,38.0,574
+collaboration,domestic (1 country),1044,48.38,28.0,1016
+team_size,single-author,764,37.76,17.0,781
+team_size,2–3 authors,737,49.58,30.0,574
+team_size,4+ authors,154,73.17,45.0,1016
+country,HK,87,73.71,56.0,335
+country,TR,56,66.14,52.0,369
+country,TW,175,68.04,47.0,781
+country,KR,40,73.30,44.0,378
+country,NL,27,70.37,43.0,342
+country,CN,105,54.80,42.0,231
+country,MO,15,56.93,40.0,183
+country,ES,62,50.18,38.0,218
+country,GB,75,53.61,38.0,238
+country,IR,59,58.73,38.0,342
+country,BE,35,61.71,38.0,259
+country,AU,58,41.07,31.5,202
+country,FR,35,37.40,29.0,163
+country,JP,62,42.42,28.0,170
+country,DE,19,35.05,26.0,115
+country,US,438,42.00,19.0,1016
+country,SE,16,74.19,17.0,460
+country,CA,43,33.84,17.0,178
+country,NZ,23,35.74,15.0,226

@@ -23,3 +23,11 @@ data/references_2012-2025.json
 
 # Co-citation graph export for external tools — reproducible (scientometrics/run.py)
 data/cocitation.graphml
+
+# Collaboration graph exports for external tools — reproducible (bibliometrics/collaboration.py)
+data/collab_authors.graphml
+data/collab_institutions.graphml
+data/collab_countries.graphml
+
+# Flattened authorship table — reproducible from the corpus (bibliometrics/affiliations.py)
+data/authorships.csv
