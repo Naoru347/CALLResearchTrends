@@ -17,3 +17,6 @@ data/cache/
 # Merged corpus — large + fully reproducible (build_corpus.py / validate_toc.py)
 data/corpus_2012-2025.json
 data/corpus_research_2012-2025.json
+
+# Normalized reference edge map — large + reproducible (references.py)
+data/references_2012-2025.json

@@ -1,0 +1,57 @@
+journal,year,records,with_refs,rate_pct,median_refs,total_refs
+CALICO Journal,2012,55,33,60,35,1294
+CALICO Journal,2013,132,47,36,20,1084
+CALICO Journal,2014,36,17,47,25,500
+CALICO Journal,2015,40,14,35,23,340
+CALICO Journal,2016,24,10,42,33,399
+CALICO Journal,2017,47,10,21,27,278
+CALICO Journal,2018,22,4,18,15,88
+CALICO Journal,2019,29,18,62,27,497
+CALICO Journal,2020,36,22,61,23,490
+CALICO Journal,2021,52,31,60,20,707
+CALICO Journal,2022,24,13,54,10,318
+CALICO Journal,2023,36,18,50,9,320
+CALICO Journal,2024,26,5,19,7,85
+CALICO Journal,2025,37,10,27,27,257
+Computer Assisted Language Learning,2012,58,41,71,40,1707
+Computer Assisted Language Learning,2013,44,39,89,43,1629
+Computer Assisted Language Learning,2014,44,39,89,49,1925
+Computer Assisted Language Learning,2015,30,28,93,44,1384
+Computer Assisted Language Learning,2016,24,23,96,45,1147
+Computer Assisted Language Learning,2017,62,56,90,52,2900
+Computer Assisted Language Learning,2018,40,38,95,55,2208
+Computer Assisted Language Learning,2019,113,113,100,54,6343
+Computer Assisted Language Learning,2020,66,65,98,52,3539
+Computer Assisted Language Learning,2021,91,91,100,58,5492
+Computer Assisted Language Learning,2022,85,83,98,60,5371
+Computer Assisted Language Learning,2023,53,53,100,62,3484
+Computer Assisted Language Learning,2024,65,61,94,60,3912
+Computer Assisted Language Learning,2025,110,108,98,59,6696
+Language Learning & Technology,2012,37,15,41,34,630
+Language Learning & Technology,2013,45,29,64,27,1036
+Language Learning & Technology,2014,49,28,57,43,1207
+Language Learning & Technology,2015,45,19,42,32,683
+Language Learning & Technology,2016,53,23,43,29,733
+Language Learning & Technology,2017,47,6,13,18,136
+Language Learning & Technology,2018,45,4,9,36,153
+Language Learning & Technology,2019,40,6,15,39,225
+Language Learning & Technology,2020,41,0,0,0,0
+Language Learning & Technology,2021,42,0,0,0,0
+Language Learning & Technology,2022,41,0,0,0,0
+Language Learning & Technology,2023,47,0,0,0,0
+Language Learning & Technology,2024,58,0,0,0,0
+Language Learning & Technology,2025,63,28,44,36,1171
+ReCALL,2012,31,20,65,51,910
+ReCALL,2013,35,26,74,36,937
+ReCALL,2014,45,33,73,51,1666
+ReCALL,2015,21,13,62,38,491
+ReCALL,2016,27,19,70,48,987
+ReCALL,2017,31,22,71,60,1335
+ReCALL,2018,25,20,80,54,1029
+ReCALL,2019,27,15,56,49,712
+ReCALL,2020,38,18,47,55,1044
+ReCALL,2021,27,27,100,51,1360
+ReCALL,2022,22,19,86,42,916
+ReCALL,2023,20,19,95,46,792
+ReCALL,2024,27,27,100,58,1553
+ReCALL,2025,30,30,100,41,1185
